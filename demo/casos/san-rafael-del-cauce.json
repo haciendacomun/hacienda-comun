@@ -1,0 +1,901 @@
+{
+ "caso": "San Rafael del Cauce",
+ "nota": "Caso de estudio ficticio. El municipio, las cifras, los contratos y las respuestas de la entidad son inventados con fines de formación.",
+ "licencia": "CC-BY-SA-4.0",
+ "municipio": "San Rafael del Cauce",
+ "sujeto": "Municipio de San Rafael del Cauce, sector central (ficticio)",
+ "contraloria": "Contraloría territorial de ejemplo",
+ "vigencia": 2025,
+ "resumen": {
+  "presupuesto_definitivo_millones": 96480,
+  "recaudo_porcentaje": 94.5,
+  "fuente": "Informe del caso, resultados de la gestión presupuestal"
+ },
+ "solicitud_informacion": "2026-08-04",
+ "etapas": [
+  {
+   "numero": 1,
+   "nombre": "Planeación: conocimiento",
+   "inicio": "2026-08-03",
+   "fin": "2026-08-23"
+  },
+  {
+   "numero": 2,
+   "nombre": "Planeación: riesgos y programa",
+   "inicio": "2026-08-24",
+   "fin": "2026-09-13"
+  },
+  {
+   "numero": 3,
+   "nombre": "Ejecución e informe",
+   "inicio": "2026-09-14",
+   "fin": "2026-10-25"
+  }
+ ],
+ "carta_observaciones": "2026-10-05",
+ "encargos": [
+  {
+   "tipo": "AFGR",
+   "codigo": "SRC-AFGR",
+   "materia": "",
+   "equipo": [
+    "L",
+    "F",
+    "P",
+    "C"
+   ],
+   "pasos": {
+    "A": "Memorando de asignación del 3 de agosto: objetivo, sujeto (Municipio de San Rafael del Cauce, sector central), vigencia 2025, equipo de cuatro auditores y supervisor. Las cuatro declaraciones de independencia, firmadas sin conflictos. Comunicación de inicio radicada con la solicitud de información y el modelo de carta de salvaguarda (Modelo 08-AFGR).",
+    "B1": "Alcance: sector central, vigencia 2025, macroprocesos de gestión financiera y de gestión presupuestal y resultados. Los recursos del SGP (61.430 millones de recaudo) se auditan en lo que corresponde a la contraloría territorial; las regalías quedan por fuera por ser de competencia prevalente de la CGR.",
+    "B2": "Municipio de sexta categoría, 48.200 habitantes y plan de desarrollo «San Rafael avanza 2024-2027». El SGP financia el 67,3% del recaudo y los ingresos tributarios apenas el 8,6%. Señales de riesgo: cartera predial creciente, cofinanciación presupuestada sin recaudo y alta contratación directa.",
+    "B3": "FURAG con desempeño institucional medio. La evaluación del control interno contable reporta debilidades en la depuración de cartera y en las conciliaciones. El mapa de riesgos no incluye riesgos fiscales de cartera ni de supervisión de obras.",
+    "B4": "Análisis horizontal y vertical 2024-2025: el activo crece 7,0% (bienes de uso público +4.500 millones) y el resultado del ejercicio sube 39%. Indicadores: endeudamiento 15,0%, autonomía fiscal 8,6%, dependencia del SGP 67,3%, reservas sobre compromisos 9,3% y Ley 617 en 78,0% frente al límite de 80%. La variación patrimonial no explicada por el resultado (1.950 millones) queda para revisar en las notas.",
+    "B5": "Gestión financiera: ingresos y cartera, bienes, pasivos contingentes y tesorería. Gestión presupuestal y resultados: programación del ingreso, cierre presupuestal, límites de gasto, planeación y resultados, y gestión contractual. Cada proceso tiene sus cuentas o rubros significativos y su responsable.",
+    "B6": "Cuenta 2025: oportunidad 100, suficiencia 85 y calidad 72 por diferencias entre CHIP y CUIPO; total 78,7 puntos, concepto desfavorable. Plan de mejoramiento: cumplimiento 75% y efectividad 25%; total 35 puntos, no cumple.",
+    "B7": "Prueba de recorrido con información de la cuenta y de la entidad: doce riesgos fiscales (R1 a R12) con fuente, control y diseño. Riesgo combinado: siete altos, tres medios y dos bajos; los altos están en cartera predial, bienes, reservas, metas, contratación directa, obras y PAE.",
+    "B8": "Nivel global de riesgo combinado alto: riesgo de detección aceptable bajo y pruebas sustantivas extensas. De doce factores del riesgo de auditoría, cinco empezaron en nivel alto; al cierre siguen dos (calidad de la información y ausencia de pruebas presenciales), que se declaran como limitación.",
+    "B9": "Materialidad financiera sobre ingresos totales (1% de 93.400 millones): planeación 934, ejecución 700,5 y umbral insignificante 46,7. Presupuestal: ingresos 912,2 sobre el recaudo y gastos 883,4 sobre los compromisos. Hechos materiales por su naturaleza: recursos de destinación específica, litigios con fallo en contra, cifras de la Ley 617 e indicios de fraude.",
+    "B10": "Cada riesgo alto o medio tiene un procedimiento sustantivo con aserción, criterio, fuente, responsable y semana; los bajos se cubren con pruebas analíticas. Procedimientos generales: saldos iniciales, partes vinculadas, carta de salvaguarda, hechos posteriores y estimaciones contables.",
+    "B11": "Universo SECOP II: 1.040 contratos por 31.600 millones, 74% por contratación directa. Muestra no estadística de 10 contratos por 6.117 millones (19,4% del valor): todas las obras y el PAE, los de mayor valor por modalidad y contratos directos.",
+    "B12": "Plan de trabajo aprobado en la mesa de trabajo del 13 de septiembre (ayuda de memoria): objetivo general y cinco específicos, materialidad, muestra, ocho metas del plan de desarrollo y cronograma de ocho semanas. En la mesa se analizó el riesgo de fraude en obras y en el PAE.",
+    "E1": "Saldos de apertura 2025 iguales a los de cierre 2024. Parte vinculada: ESE municipal (convenio CI-045-2025). Hechos posteriores: tres fallos judiciales notificados en enero de 2026. Estimaciones: deterioro de cartera no calculado y provisiones desactualizadas. Carta de salvaguarda firmada por el alcalde.",
+    "E2": "Pruebas de la Hoja 5 ejecutadas: cartera predial por vigencias, conciliación de bienes de uso público con obras recibidas, procesos judiciales frente a provisiones, partidas conciliatorias, reservas frente a contratos y soporte de la cofinanciación. Siete observaciones financieras y presupuestales registradas en la matriz.",
+    "E3": "Diez contratos calificados: eficacia 73,5, eficiencia 58,8 y economía 74,9, ponderados por valor; calificación contractual 69,1. Observaciones en LP-006-2025 (pagos superiores al avance), SA-005-2025 (ración por encima de la referencia) y CPS-077-2025 (publicación).",
+    "E4": "Ocho metas evaluadas: eficacia promedio 66,0% y eficiencia 73,4%; calificación de planeación y resultados 69,7. Metas críticas: aulas rurales (33%) y actualización catastral (0%), que además afecta el recaudo predial.",
+    "E5": "Incorrecciones por 1.895 millones (cartera 1.180, provisiones 620 y partidas conciliatorias 95) e imposibilidad por 410 millones en bienes de uso público: 2.305 millones, 2,5 veces la materialidad, sin efecto generalizado. Opinión con salvedades.",
+    "E6": "Observaciones presupuestales por 180 millones en ingresos y 405 en gastos, por debajo de la materialidad: gestión presupuestal razonable. Gestión y resultados 69,4 puntos: con observaciones. Concepto consolidado: razonable.",
+    "E7": "Control fiscal interno 2,08 en escala de 1 a 3: ineficiente. Cuenta: desfavorable (78,7). Plan de mejoramiento: no cumple (35). Con opinión con salvedades y concepto consolidado razonable, la cuenta 2025 fenece.",
+    "E8": "Carta de observaciones enviada el 5 de octubre con doce observaciones; la entidad respondió dentro del plazo. Se retiró la observación de publicación en SECOP II y se mantuvieron once, consolidadas en la matriz de hallazgos y en el informe final con la estructura del Modelo 11-AFGR."
+   },
+   "revision_supervisor": [
+    {
+     "paso": "B9",
+     "nota": "Bien justificada la base de ingresos. Dejen explícito por qué descartaron los activos totales."
+    },
+    {
+     "paso": "E5",
+     "nota": "La imposibilidad de bienes de uso público está bien tratada. Verifiquen que la suma con las incorrecciones coincida con la Hoja 8."
+    },
+    {
+     "paso": "E8",
+     "nota": "Informe revisado. Listo para aprobación en mesa de trabajo."
+    }
+   ],
+   "no_aplica": {},
+   "observaciones": [
+    {
+     "titulo": "Cartera del impuesto predial de más de cinco años sin deterioro ni depuración",
+     "eje": "Financiero",
+     "cuantia": 1180,
+     "presunto_detrimento": 0,
+     "incidencias": [
+      "A"
+     ],
+     "reincidente": true,
+     "referencia": "H8 · R1",
+     "en_carta": true,
+     "decision": "Se mantiene",
+     "criterio": "Resolución 533 de 2015 de la CGN (marco normativo para entidades de gobierno), norma de cuentas por cobrar: reconocer el deterioro cuando haya evidencia objetiva de incumplimiento. Estatuto Tributario, art. 817 (prescripción de la acción de cobro).",
+     "condicion": "Al 31 de diciembre de 2025 el impuesto predial por cobrar asciende a 8.120 millones, 2,8 años de recaudo. De ese saldo, 1.180 millones corresponden a vigencias de más de cinco años sin deterioro registrado ni depuración, aunque la acción del plan de mejoramiento anterior preveía depurarla.",
+     "causa": "El comité de sostenibilidad contable no tiene cronograma de depuración, el cobro coactivo no prioriza la cartera más antigua y la actualización catastral programada para 2025 no se contrató.",
+     "efecto": "Sobrestimación del activo y del patrimonio en 1.180 millones y riesgo de pérdida de recursos por prescripción de la acción de cobro.",
+     "respuesta_entidad": "La administración expidió en 2025 el acto de depuración y adelanta mesas con la oficina de cobro coactivo; solicita retirar la observación porque la depuración está en curso.",
+     "analisis_respuesta": "La respuesta confirma que la depuración no se materializó al cierre y no aporta el cálculo del deterioro. Se mantiene como hallazgo administrativo reincidente."
+    },
+    {
+     "titulo": "Fallos judiciales en contra no reconocidos en las provisiones",
+     "eje": "Financiero",
+     "cuantia": 620,
+     "presunto_detrimento": 0,
+     "incidencias": [
+      "A"
+     ],
+     "reincidente": false,
+     "referencia": "H8 · R3",
+     "en_carta": true,
+     "decision": "Se mantiene",
+     "criterio": "Resolución 533 de 2015 de la CGN, norma de provisiones: reconocer una provisión cuando la salida de recursos sea probable y pueda estimarse con fiabilidad.",
+     "condicion": "Tres procesos con fallo de primera instancia en contra del municipio, notificados en 2025 por 620 millones, no se incorporaron a la provisión para litigios, que quedó prácticamente igual a la de 2024 (9.880 millones frente a 9.950).",
+     "causa": "La oficina jurídica reporta a contabilidad cada semestre y el último reporte no incluyó los fallos del segundo semestre; no hay conciliación entre el sistema de procesos y la contabilidad.",
+     "efecto": "Subestimación del pasivo y del gasto del periodo en 620 millones.",
+     "respuesta_entidad": "Los fallos fueron apelados, por lo que no son definitivos.",
+     "analisis_respuesta": "La norma exige la provisión cuando la salida de recursos es probable, lo que ocurre con un fallo de primera instancia desfavorable aun en apelación. Se mantiene."
+    },
+    {
+     "titulo": "Variación de los bienes de uso público sin soporte verificable",
+     "eje": "Financiero",
+     "cuantia": 410,
+     "presunto_detrimento": 0,
+     "incidencias": [
+      "A"
+     ],
+     "reincidente": false,
+     "referencia": "H8 · R2",
+     "en_carta": true,
+     "decision": "Se mantiene",
+     "criterio": "Resolución 533 de 2015 de la CGN, norma de bienes de uso público. GAT 4.0, num. 1.2.6.4, sobre las limitaciones al alcance.",
+     "condicion": "Los bienes de uso público aumentaron 4.500 millones; las obras recibidas y liquidadas en SECOP II explican 4.090 millones. La diferencia de 410 millones no pudo verificarse porque la entidad no entregó la relación de obras capitalizadas.",
+     "causa": "No existe inventario ni conciliación periódica entre almacén, obras públicas y contabilidad.",
+     "efecto": "Imposibilidad de obtener evidencia suficiente sobre 410 millones del activo; incertidumbre sobre la existencia y la valuación de esos bienes.",
+     "respuesta_entidad": "Se anexa una relación preliminar de obras.",
+     "analisis_respuesta": "La relación no tiene actas de recibo ni valores conciliados; la limitación persiste y se refleja en la opinión. Se mantiene."
+    },
+    {
+     "titulo": "Partidas conciliatorias bancarias de más de 360 días",
+     "eje": "Financiero",
+     "cuantia": 95,
+     "presunto_detrimento": 0,
+     "incidencias": [
+      "A"
+     ],
+     "reincidente": true,
+     "referencia": "H8 · R4",
+     "en_carta": true,
+     "decision": "Se mantiene",
+     "criterio": "Procedimiento contable de la CGN para las conciliaciones bancarias y manual de políticas contables del municipio.",
+     "condicion": "Las conciliaciones de diciembre de 2025 muestran partidas por 95 millones con más de 360 días sin identificar ni depurar.",
+     "causa": "Las conciliaciones se firman cada mes, pero nadie tiene asignada la tarea de investigar y depurar las partidas antiguas.",
+     "efecto": "Incertidumbre sobre el saldo del efectivo por 95 millones.",
+     "respuesta_entidad": null,
+     "analisis_respuesta": "La entidad no se pronunció sobre esta observación. Se mantiene."
+    },
+    {
+     "titulo": "Reservas presupuestales sobre contratos terminados antes del cierre",
+     "eje": "Presupuestal",
+     "cuantia": 310,
+     "presunto_detrimento": 0,
+     "incidencias": [
+      "A",
+      "D"
+     ],
+     "reincidente": false,
+     "referencia": "H9 · R5",
+     "en_carta": true,
+     "decision": "Se mantiene",
+     "criterio": "Decreto 111 de 1996, art. 89: las reservas presupuestales solo amparan compromisos que no se hayan cumplido al 31 de diciembre.",
+     "condicion": "De las reservas constituidas por 8.230 millones, 310 millones corresponden a contratos terminados y recibidos antes del 31 de diciembre de 2025, que debían pagarse como cuentas por pagar o liberarse.",
+     "causa": "El cierre presupuestal no verifica el estado de cada contrato antes de constituir las reservas.",
+     "efecto": "Reservas sin justificación por 310 millones que restan transparencia a la ejecución y distorsionan el resultado presupuestal.",
+     "respuesta_entidad": "Las reservas se constituyeron con la información disponible al cierre.",
+     "analisis_respuesta": "Las actas de recibo final son anteriores al cierre: la información estaba disponible. Se mantiene con presunta incidencia disciplinaria."
+    },
+    {
+     "titulo": "Compromisos asumidos sin certificado de disponibilidad previo",
+     "eje": "Presupuestal",
+     "cuantia": 95,
+     "presunto_detrimento": 0,
+     "incidencias": [
+      "A",
+      "D"
+     ],
+     "reincidente": false,
+     "referencia": "H9 · R5",
+     "en_carta": true,
+     "decision": "Se mantiene",
+     "criterio": "Decreto 111 de 1996, art. 71: ningún acto que afecte las apropiaciones puede expedirse sin certificado de disponibilidad previo.",
+     "condicion": "Dos órdenes de suministro por 95 millones se firmaron antes de expedir el certificado de disponibilidad (hecho cumplido).",
+     "causa": "Débil control previo de la secretaría de hacienda sobre la secuencia entre el certificado y el compromiso.",
+     "efecto": "Recursos comprometidos sin respaldo presupuestal previo.",
+     "respuesta_entidad": "Se trató de una urgencia por la temporada de lluvias.",
+     "analisis_respuesta": "No se declaró urgencia manifiesta ni se siguieron sus procedimientos. Se mantiene."
+    },
+    {
+     "titulo": "Recaudo de estampillas registrado en un rubro equivocado",
+     "eje": "Presupuestal",
+     "cuantia": 180,
+     "presunto_detrimento": 0,
+     "incidencias": [
+      "A"
+     ],
+     "reincidente": false,
+     "referencia": "H9 · R6",
+     "en_carta": true,
+     "decision": "Se mantiene",
+     "criterio": "Catálogo de Clasificación Presupuestal para Entidades Territoriales (CCPET).",
+     "condicion": "El recaudo de estampillas por 180 millones se registró en el rubro de otros ingresos tributarios y no en el de estampillas, lo que también explica parte de las diferencias entre CHIP y CUIPO.",
+     "causa": "Parametrización errada del sistema financiero.",
+     "efecto": "Información presupuestal que no refleja el origen de los ingresos de destinación específica.",
+     "respuesta_entidad": "La parametrización se corrigió en marzo de 2026.",
+     "analisis_respuesta": "La corrección es posterior al cierre de la vigencia auditada. Se mantiene y se verificará en el seguimiento."
+    },
+    {
+     "titulo": "Pagos de la construcción del aula rural superiores al avance físico",
+     "eje": "Contractual",
+     "cuantia": 1320,
+     "presunto_detrimento": 198,
+     "incidencias": [
+      "A",
+      "F",
+      "D"
+     ],
+     "reincidente": false,
+     "referencia": "H6 · LP-006-2025",
+     "en_carta": true,
+     "decision": "Se mantiene",
+     "criterio": "Ley 80 de 1993, arts. 4 y 26; Ley 1474 de 2011, arts. 83 y 84 (supervisión e interventoría); cláusula de forma de pago del contrato LP-006-2025.",
+     "condicion": "Al cierre de 2025 el contrato LP-006-2025 (1.320 millones) registra pagos por 990 millones (75%) frente a un avance físico certificado del 60% (792 millones). La diferencia de 198 millones no corresponde a anticipo amortizable.",
+     "causa": "Las actas parciales se aprobaron sin verificación de cantidades por la supervisión; no se aplicaron las listas de chequeo adoptadas en el plan de mejoramiento.",
+     "efecto": "Presunto detrimento por 198 millones mientras no se ejecute la obra pagada, y riesgo de que el aula no se termine.",
+     "respuesta_entidad": "El contratista se comprometió a terminar la obra en el primer trimestre de 2026.",
+     "analisis_respuesta": "El compromiso no desvirtúa el pago de obra no ejecutada al cierre. Se mantiene con presunta incidencia fiscal y disciplinaria y se traslada con el Modelo 14-PF."
+    },
+    {
+     "titulo": "Precio de la ración del PAE superior al precio de referencia",
+     "eje": "Contractual",
+     "cuantia": 1150,
+     "presunto_detrimento": 85.2,
+     "incidencias": [
+      "A",
+      "F",
+      "D"
+     ],
+     "reincidente": false,
+     "referencia": "H6 · SA-005-2025",
+     "en_carta": true,
+     "decision": "Se mantiene",
+     "criterio": "Ley 80 de 1993, art. 25 (principio de economía); Decreto 1082 de 2015 (análisis del sector y estudio de mercado); lineamientos técnicos del PAE.",
+     "condicion": "El contrato SA-005-2025 pagó la ración a un valor 8% superior al precio de referencia del análisis del sector y al de municipios de la misma categoría. Sobre los 1.065 millones pagados por raciones, el mayor valor asciende a 85,2 millones.",
+     "causa": "El estudio de mercado se basó en tres cotizaciones sin contrastarlas con precios de referencia.",
+     "efecto": "Presunto detrimento por 85,2 millones.",
+     "respuesta_entidad": "Los precios incluyen el transporte a sedes rurales dispersas.",
+     "analisis_respuesta": "El análisis del sector ya incluye el costo del transporte rural. Se mantiene con presunta incidencia fiscal y disciplinaria."
+    },
+    {
+     "titulo": "Publicación extemporánea de un contrato en SECOP II",
+     "eje": "Contractual",
+     "cuantia": 24,
+     "presunto_detrimento": 0,
+     "incidencias": [
+      "A"
+     ],
+     "reincidente": false,
+     "referencia": "H6 · CPS-077-2025",
+     "en_carta": true,
+     "decision": "Retirada",
+     "criterio": "Decreto 1082 de 2015, art. 2.2.1.1.1.7.1: publicar los documentos del proceso dentro de los tres días siguientes a su expedición.",
+     "condicion": "El contrato CPS-077-2025 aparecía publicado cinco días después de su firma.",
+     "causa": "Falta de control de plazos de publicación.",
+     "efecto": "Posible afectación del principio de publicidad.",
+     "respuesta_entidad": "Se anexa la constancia de SECOP II: el contrato se publicó al día siguiente de su firma; la fecha visible corresponde a una modificación posterior.",
+     "analisis_respuesta": "La constancia desvirtúa la observación. Se retira."
+    },
+    {
+     "titulo": "Metas del plan de desarrollo con baja eficacia: aulas rurales y actualización catastral",
+     "eje": "Planeación y resultados",
+     "cuantia": 0,
+     "presunto_detrimento": 0,
+     "incidencias": [
+      "A"
+     ],
+     "reincidente": false,
+     "referencia": "H7",
+     "en_carta": true,
+     "decision": "Se mantiene",
+     "criterio": "Ley 152 de 1994 (planes de desarrollo) y plan de desarrollo «San Rafael avanza 2024-2027».",
+     "condicion": "De ocho metas evaluadas, la eficacia promedio fue de 66%. La construcción de aulas rurales alcanzó el 33% (1 de 3) y la actualización catastral el 0%, pese a tener 450 millones programados.",
+     "causa": "No hay tablero de seguimiento del plan de acción ni informes trimestrales de avance.",
+     "efecto": "Incumplimiento de metas del plan de desarrollo y efecto negativo sobre el recaudo predial.",
+     "respuesta_entidad": "La actualización catastral se contratará en 2026 con el gestor catastral.",
+     "analisis_respuesta": "La respuesta confirma el incumplimiento en la vigencia. Se mantiene."
+    },
+    {
+     "titulo": "Control fiscal interno ineficiente y plan de mejoramiento no efectivo",
+     "eje": "Control fiscal interno",
+     "cuantia": 0,
+     "presunto_detrimento": 0,
+     "incidencias": [
+      "A"
+     ],
+     "reincidente": true,
+     "referencia": "H1 y A1",
+     "en_carta": true,
+     "decision": "Se mantiene",
+     "criterio": "GAT 4.0, num. 1.4.1.3 (calidad y eficiencia del control fiscal interno) y num. 1.3.3.5 (plan de mejoramiento); Ley 87 de 1993.",
+     "condicion": "El control fiscal interno obtuvo 2,08 en escala de 1 a 3 (ineficiente). El plan de mejoramiento obtuvo 35 puntos: de ocho acciones, seis se cumplieron, pero solo dos fueron efectivas.",
+     "causa": "Los controles existen en el papel pero no se aplican ni se supervisan; la oficina de control interno no verifica la efectividad de las acciones.",
+     "efecto": "Persistencia de las deficiencias que originaron los hallazgos anteriores.",
+     "respuesta_entidad": "Se fortalecerá el seguimiento de la oficina de control interno.",
+     "analisis_respuesta": "Se mantiene; el compromiso se incorpora al nuevo plan de mejoramiento."
+    }
+   ],
+   "expediente": [
+    {
+     "grupo": "Planeación",
+     "documento": "Memorando de asignación",
+     "fecha": "2026-08-03"
+    },
+    {
+     "grupo": "Planeación",
+     "documento": "Declaraciones de independencia del equipo",
+     "fecha": "2026-08-03"
+    },
+    {
+     "grupo": "Comunicaciones con la entidad",
+     "documento": "Comunicación de inicio y solicitud de información",
+     "fecha": "2026-08-04"
+    },
+    {
+     "grupo": "Comunicaciones con la entidad",
+     "documento": "Carta de salvaguarda firmada por el alcalde",
+     "fecha": "2026-08-12"
+    },
+    {
+     "grupo": "Mesas de trabajo",
+     "documento": "Ayuda de memoria: aprobación del plan de trabajo",
+     "fecha": "2026-09-13"
+    },
+    {
+     "grupo": "Papeles de trabajo",
+     "documento": "PT 04-AFGR diligenciado (Hojas 1 a 10)",
+     "fecha": "2026-10-20"
+    },
+    {
+     "grupo": "Informe y contradicción",
+     "documento": "Carta de observaciones enviada a la entidad",
+     "fecha": "2026-10-05"
+    },
+    {
+     "grupo": "Informe y contradicción",
+     "documento": "Respuesta de la entidad a la carta de observaciones",
+     "fecha": "2026-10-15"
+    },
+    {
+     "grupo": "Mesas de trabajo",
+     "documento": "Ayuda de memoria: análisis de respuestas y aprobación del informe",
+     "fecha": "2026-10-20"
+    },
+    {
+     "grupo": "Informe y contradicción",
+     "documento": "Informe final de auditoría (Modelo 11-AFGR)",
+     "fecha": "2026-10-24"
+    },
+    {
+     "grupo": "Informe y contradicción",
+     "documento": "Traslados de hallazgos fiscales (Modelo 14-PF)",
+     "fecha": "2026-10-24"
+    }
+   ],
+   "indicadores": {
+    "autonomia": 8.6,
+    "dependencia_sgp": 67.3,
+    "ley617": 78,
+    "reservas": 9.3,
+    "contratacion_directa": 74,
+    "fuente": "Cifras simuladas del caso ficticio"
+   },
+   "informe": {
+    "opinion": "Con salvedades",
+    "concepto_presupuestal": "Razonable",
+    "gestion_resultados": "Con observaciones",
+    "puntaje_gr": "69,4",
+    "concepto_consolidado": "Razonable",
+    "fenecimiento": "Fenece",
+    "fundamento": "Las incorrecciones (1.895 millones: cartera predial 1.180, provisiones 620 y partidas conciliatorias 95) y la imposibilidad de verificar 410 millones de bienes de uso público suman 2.305 millones, 2,5 veces la materialidad de planeación de 934 millones. Ninguno de estos hechos tiene efecto generalizado, porque se concentran en cuentas identificadas y no comprometen el conjunto de los estados financieros; por eso la opinión es con salvedades.\n\nDos factores del riesgo de auditoría siguieron altos al cierre: la calidad de la información rendida y la ausencia de pruebas presenciales, que se compensaron con pruebas analíticas y cruces entre la cuenta rendida, CHIP, CUIPO, SECOP II y la información entregada por la entidad.",
+    "resultados_financiero": "El activo asciende a 142.600 millones (bienes de uso público 48,6% y propiedades, planta y equipo 26,8%) y el pasivo a 21.340 millones, cuya partida principal es la provisión para litigios. Las pruebas se concentraron en cartera, bienes, provisiones y efectivo, donde se determinaron las incorrecciones y la imposibilidad descritas en la opinión. Los saldos iniciales coinciden con los de cierre de 2024 y no se identificaron partes vinculadas con efectos materiales.",
+    "resultados_presupuestal": "El presupuesto definitivo fue de 96.480 millones; se recaudó el 94,5% y se comprometió el 91,6%, con un resultado presupuestal de 2.875 millones. Las observaciones presupuestales suman 180 millones en ingresos y 405 en gastos, por debajo de la materialidad: la gestión presupuestal es razonable.\n\nLa gestión contractual obtuvo 69,1 puntos (muestra de 10 contratos por 6.117 millones) y la planeación y resultados 69,7 (ocho metas con eficacia promedio de 66%): la gestión y resultados es con observaciones (69,4 puntos). El indicador de la Ley 617 de 2000 fue de 78,0%, dentro del límite de 80% para la sexta categoría.",
+    "control_fiscal_interno": "La calidad y eficiencia del control fiscal interno obtuvo 2,08 en escala de 1 a 3: ineficiente (gestión financiera 2,38; gestión presupuestal y resultados 1,94). La rendición de la cuenta obtuvo 78,7 puntos, concepto desfavorable, por diferencias entre CHIP y CUIPO. El plan de mejoramiento obtuvo 35 puntos y no cumple: seis de ocho acciones se cumplieron, pero solo dos fueron efectivas.",
+    "limitaciones": "No se hicieron pruebas físicas de inventarios ni visitas de obra; los cruces se hicieron con información documental. La relación de obras capitalizadas no se entregó completa, lo que originó la imposibilidad sobre 410 millones de bienes de uso público. El nivel de seguridad es razonable para la opinión y el concepto emitidos.",
+    "comparacion": "Frente a la referencia de los municipios de sexta categoría, San Rafael del Cauce tiene baja autonomía fiscal (8,6%), alta dependencia del SGP (67,3%) y un indicador de la Ley 617 cercano al límite (78,0%). La contratación directa (74% de los contratos) es alta y explica el riesgo de selección objetiva incluido en la planeación.",
+    "conclusiones": "La cuenta 2025 fenece: la opinión con salvedades y el concepto consolidado razonable cumplen la regla de fenecimiento. Los principales retos del municipio son depurar la cartera predial y actualizar el catastro, reconocer los litigios en la contabilidad, fortalecer la supervisión de obras y el control de precios del PAE, y hacer efectivo su plan de mejoramiento.\n\nSe configuran once hallazgos administrativos: dos con presunta incidencia fiscal por 283,2 millones y cuatro con presunta incidencia disciplinaria."
+   }
+  },
+  {
+   "tipo": "AC",
+   "codigo": "SRC-AC",
+   "materia": "Recursos del SGP para educación: calidad matrícula",
+   "equipo": [
+    "L",
+    "C",
+    "F",
+    "P"
+   ],
+   "pasos": {
+    "AC1": "Memorando de asignación del 3 de agosto con objetivo general y cuatro específicos sobre los recursos de calidad matrícula de 2025. Las cuatro declaraciones de independencia, firmadas. Comunicación de inicio radicada con la solicitud de información y el modelo de carta de salvaguarda (Modelo 05-AC), que el alcalde firmó el 12 de agosto.",
+    "AC2": "Materia cuantitativa: recursos de calidad matrícula del SGP asignados en 2025 por 980 millones, su incorporación, su ejecución (812 millones comprometidos) y su saldo al cierre (168 millones). Se puede medir con el presupuesto, los contratos y los pagos.",
+    "AC3": "Matriz de diez criterios con su fuente: Ley 715 de 2001, Decreto 1075 de 2015, Decreto 111 de 1996, Ley 80 de 1993, Ley 1150 de 2007, Decreto 1082 de 2015, Ley 1474 de 2011 y manual de manejo de bienes del municipio. Cada criterio se puede verificar con evidencia documental.",
+    "AC4": "La secretaría de educación coordina 34 sedes y 6.500 estudiantes. El municipio no está certificado en educación: administra los recursos de calidad y el departamento, la prestación del servicio. La ejecución se tomó del sistema financiero, de CUIPO y de la cuenta rendida.",
+    "AC5": "Siete riesgos de incumplimiento identificados; los altos son el uso de los recursos en fines no permitidos, los pagos sin verificar la prestación del transporte y los bienes sin control de entrega. Factores de riesgo de fraude: contratación del transporte y entrega de dotación en sedes dispersas.",
+    "AC6": "Prueba de recorrido del proceso de ejecución: el control de la fuente de financiación en hacienda es inadecuado; la supervisión del transporte se basa solo en la certificación del contratista; el almacén no registra los bienes entregados en las sedes. Riesgo combinado alto en tres de siete riesgos.",
+    "AC7": "Riesgo de auditoría con mitigaciones (cruce de planillas y verificación de inventarios de las sedes). Materialidad cuantitativa: 2% de los recursos auditados (19,6 millones); cualitativa: todo uso no permitido de recursos de destinación específica.",
+    "AC8": "Universo: 4 compromisos y 34 actas de pago por 812 millones. Se revisó el 100% de los compromisos y la totalidad de las actas de transporte y de dotación, por su riesgo alto.",
+    "AC9": "Estrategia con enfoque sustantivo; programa con procedimientos por criterio, responsables y fechas; cronograma de seis semanas aprobado en la mesa de trabajo del 24 de agosto (ayuda de memoria, Modelo 12-PF).",
+    "AC10": "Información validada contra CUIPO, SECOP II y la cuenta rendida. Procedimientos ejecutados y documentados en papeles de trabajo referenciados; la diferencia inicial de 54 millones con CUIPO se concilió durante la auditoría.",
+    "AC11": "Cinco observaciones con criterio, condición, causa, efecto y presunta incidencia registradas en la matriz de hallazgos: uso no permitido, rutas no prestadas, dotación sin entrega, saldos sin incorporar y diferencia en CUIPO.",
+    "AC12": "Carta de observaciones enviada el 5 de octubre; la entidad respondió el 15. En mesa de trabajo se retiró la observación de CUIPO y se mantuvieron cuatro; la de la dotación bajó de 41,3 a 28,5 millones con las actas aportadas.",
+    "AC13": "Con incumplimientos materiales por su naturaleza y su cuantía, pero concentrados en operaciones identificadas, el concepto es con reservas en escenario de seguridad razonable (PT 01-AC, Hoja 4).",
+    "AC14": "Informe final con objetivos, alcance, criterios, concepto y cuatro hallazgos; dos traslados con presunta incidencia fiscal (Modelo 14-PF) por 56,1 millones. La entidad formulará el plan de mejoramiento dentro del plazo de la contraloría."
+   },
+   "revision_supervisor": [
+    {
+     "paso": "AC3",
+     "nota": "La matriz está completa. Revisen que cada criterio tenga el artículo o la sección concreta de la norma."
+    },
+    {
+     "paso": "AC13",
+     "nota": "El concepto es coherente con la materialidad. Bien redactado el fundamento."
+    }
+   ],
+   "no_aplica": {
+    "CI-04": "La contraloría no registra denuncias sobre la materia en la vigencia."
+   },
+   "observaciones": [
+    {
+     "titulo": "Recursos de calidad matrícula usados para pagar servicios públicos de la alcaldía",
+     "eje": "Cumplimiento normativo",
+     "cuantia": 38.5,
+     "presunto_detrimento": 0,
+     "incidencias": [
+      "A",
+      "D"
+     ],
+     "reincidente": false,
+     "referencia": "PT 01-AC · criterio 3",
+     "en_carta": true,
+     "decision": "Se mantiene",
+     "criterio": "Ley 715 de 2001, art. 15, y Decreto 1075 de 2015: los recursos de calidad de la participación para educación se destinan a actividades que mejoren la calidad educativa.",
+     "condicion": "Con cargo al rubro de calidad matrícula se pagaron 38,5 millones de servicios públicos del edificio de la alcaldía.",
+     "causa": "La secretaría de hacienda no controla la fuente de financiación de cada pago.",
+     "efecto": "Uso de recursos de destinación específica en un fin no permitido; se dejaron de atender necesidades de las sedes educativas.",
+     "respuesta_entidad": "Se trató de un error de imputación que se corregirá con recursos propios.",
+     "analisis_respuesta": "La entidad acepta el hecho; el reintegro no se había hecho a la fecha del informe. Se mantiene con presunta incidencia disciplinaria."
+    },
+    {
+     "titulo": "Pago de rutas de transporte escolar no prestadas",
+     "eje": "Contratación",
+     "cuantia": 410,
+     "presunto_detrimento": 27.6,
+     "incidencias": [
+      "A",
+      "F",
+      "D"
+     ],
+     "reincidente": false,
+     "referencia": "PT 01-AC · criterio 5",
+     "en_carta": true,
+     "decision": "Se mantiene",
+     "criterio": "Ley 80 de 1993, arts. 4 y 26; Ley 1474 de 2011, arts. 83 y 84; cláusulas del contrato de transporte escolar SA-011-2025.",
+     "condicion": "Las planillas de asistencia de las sedes rurales muestran 46 rutas-día no prestadas entre agosto y octubre de 2025 que se pagaron en las actas parciales, por 27,6 millones.",
+     "causa": "La supervisión aprobó las actas con la certificación del contratista, sin cruzarla con las planillas de las sedes.",
+     "efecto": "Presunto detrimento por 27,6 millones y estudiantes sin transporte en esos días.",
+     "respuesta_entidad": "Algunas rutas no operaron por el estado de las vías; el contratista prestó servicios compensatorios.",
+     "analisis_respuesta": "No se aportaron soportes de los servicios compensatorios. Se mantiene con presunta incidencia fiscal y disciplinaria."
+    },
+    {
+     "titulo": "Dotación escolar sin evidencia de entrega a las sedes",
+     "eje": "Contratación",
+     "cuantia": 220,
+     "presunto_detrimento": 28.5,
+     "incidencias": [
+      "A",
+      "F"
+     ],
+     "reincidente": false,
+     "referencia": "PT 01-AC · criterio 6",
+     "en_carta": true,
+     "decision": "Se mantiene",
+     "criterio": "Manual de manejo de bienes del municipio; Ley 80 de 1993, art. 26; contrato de dotación SA-014-2025.",
+     "condicion": "De la dotación recibida por 220 millones, elementos por 41,3 millones (pupitres y tabletas) no tenían ingreso a almacén ni actas de entrega a las sedes. Con las actas aportadas en la contradicción, el valor sin soporte quedó en 28,5 millones.",
+     "causa": "El almacén no registra los bienes que el proveedor entrega directamente en las sedes.",
+     "efecto": "Presunto detrimento por 28,5 millones en bienes sin ubicar.",
+     "respuesta_entidad": "Se anexan actas de entrega de dos sedes por 12,8 millones.",
+     "analisis_respuesta": "Las actas reducen el valor a 28,5 millones, pero no desvirtúan el resto. Se mantiene con presunta incidencia fiscal."
+    },
+    {
+     "titulo": "Saldos de calidad matrícula sin incorporar al presupuesto siguiente",
+     "eje": "Recursos y presupuesto",
+     "cuantia": 168,
+     "presunto_detrimento": 0,
+     "incidencias": [
+      "A"
+     ],
+     "reincidente": false,
+     "referencia": "PT 01-AC · criterio 7",
+     "en_carta": true,
+     "decision": "Se mantiene",
+     "criterio": "Decreto 111 de 1996 y normas del SGP: los saldos no ejecutados conservan su destinación específica y se incorporan como recursos del balance.",
+     "condicion": "Los 168 millones de calidad matrícula no comprometidos en 2025 no se habían incorporado al presupuesto de 2026 a la fecha de la auditoría.",
+     "causa": "No hay seguimiento por fuente de financiación al cierre de la vigencia.",
+     "efecto": "Recursos de destinación específica sin programar para las sedes educativas.",
+     "respuesta_entidad": "Se incorporarán con el próximo acuerdo de adición presupuestal.",
+     "analisis_respuesta": "La incorporación sigue pendiente. Se mantiene."
+    },
+    {
+     "titulo": "Diferencias entre el reporte en CUIPO y la ejecución registrada",
+     "eje": "Control interno",
+     "cuantia": 54,
+     "presunto_detrimento": 0,
+     "incidencias": [
+      "A"
+     ],
+     "reincidente": false,
+     "referencia": "PT 01-AC · criterio 8",
+     "en_carta": true,
+     "decision": "Retirada",
+     "criterio": "Normas de reporte de la información presupuestal de la CGN (CUIPO).",
+     "condicion": "La ejecución de calidad matrícula reportada en CUIPO al cuarto trimestre era inferior en 54 millones a la registrada en el sistema financiero.",
+     "causa": "Reporte elaborado antes del cierre definitivo.",
+     "efecto": "Información pública inconsistente.",
+     "respuesta_entidad": "Se anexa el reporte corregido y radicado dentro del plazo de la CGN.",
+     "analisis_respuesta": "El reporte corregido concilia las cifras. Se retira."
+    }
+   ],
+   "expediente": [
+    {
+     "grupo": "Planeación",
+     "documento": "Memorando de asignación",
+     "fecha": "2026-08-03"
+    },
+    {
+     "grupo": "Planeación",
+     "documento": "Declaraciones de independencia del equipo",
+     "fecha": "2026-08-03"
+    },
+    {
+     "grupo": "Comunicaciones con la entidad",
+     "documento": "Comunicación de inicio y solicitud de información",
+     "fecha": "2026-08-04"
+    },
+    {
+     "grupo": "Comunicaciones con la entidad",
+     "documento": "Carta de salvaguarda firmada (Modelo 05-AC)",
+     "fecha": "2026-08-12"
+    },
+    {
+     "grupo": "Mesas de trabajo",
+     "documento": "Ayuda de memoria: aprobación del plan de trabajo",
+     "fecha": "2026-08-24"
+    },
+    {
+     "grupo": "Papeles de trabajo",
+     "documento": "PT 01-AC diligenciado (Hojas 1 a 4)",
+     "fecha": "2026-10-18"
+    },
+    {
+     "grupo": "Informe y contradicción",
+     "documento": "Carta de observaciones enviada a la entidad",
+     "fecha": "2026-10-05"
+    },
+    {
+     "grupo": "Informe y contradicción",
+     "documento": "Respuesta de la entidad a la carta de observaciones",
+     "fecha": "2026-10-15"
+    },
+    {
+     "grupo": "Informe y contradicción",
+     "documento": "Informe final de auditoría de cumplimiento",
+     "fecha": "2026-10-23"
+    },
+    {
+     "grupo": "Informe y contradicción",
+     "documento": "Traslados de hallazgos fiscales (Modelo 14-PF)",
+     "fecha": "2026-10-23"
+    }
+   ],
+   "informe": {
+    "concepto": "Con reservas",
+    "seguridad": "Seguridad razonable",
+    "objetivo": "Objetivo general: evaluar si la administración municipal cumplió, en la vigencia 2025, las normas que regulan la incorporación, la ejecución y el seguimiento de los recursos del SGP para educación, componente de calidad matrícula.\n\nObjetivos específicos: 1) verificar la incorporación y la destinación de los recursos; 2) evaluar la contratación financiada con ellos y su supervisión; 3) verificar el manejo de los bienes adquiridos y de los saldos al cierre; 4) evaluar los controles y el reporte de la información.",
+    "alcance": "Recursos de calidad matrícula asignados en 2025 por 980 millones, comprometidos por 812 millones en cuatro contratos y pagos, y saldo sin comprometer de 168 millones. Se revisó el 100% de los compromisos y las 34 actas de pago.",
+    "criterios": "Ley 715 de 2001 (destinación del SGP para educación), Decreto 1075 de 2015 (sector educación), Decreto 111 de 1996 (Estatuto Orgánico del Presupuesto), Ley 80 de 1993, Ley 1150 de 2007 y Decreto 1082 de 2015 (contratación), Ley 1474 de 2011 (supervisión) y manual de manejo de bienes del municipio. Se evaluaron diez criterios.",
+    "fundamento": "Se identificaron incumplimientos materiales: uso de 38,5 millones en un fin no permitido, pagos por 27,6 millones de rutas de transporte no prestadas, bienes por 28,5 millones sin evidencia de entrega y 168 millones sin incorporar al presupuesto siguiente. Por su naturaleza (recursos de destinación específica) y su cuantía superan la materialidad de 19,6 millones (2% de los recursos auditados), pero se concentran en operaciones identificadas y no comprometen el conjunto de la materia. Por eso el concepto es con reservas, en escenario de seguridad razonable.",
+    "resultados": "Objetivo 1: los recursos se incorporaron en un rubro específico, pero 38,5 millones se usaron en servicios públicos de la alcaldía y 168 millones quedaron sin programar en 2026.\n\nObjetivo 2: los cuatro contratos tienen estudios previos y se publicaron a tiempo; la supervisión del transporte escolar aprobó pagos sin verificar las planillas de las sedes.\n\nObjetivo 3: la dotación escolar no tiene registro de almacén ni actas de entrega completas.\n\nObjetivo 4: el reporte en CUIPO es oportuno; la diferencia inicial de 54 millones se corrigió durante la auditoría.",
+    "conclusiones": "La administración cumple con reservas las normas sobre los recursos de calidad matrícula. De diez criterios evaluados se cumplen cinco, uno parcialmente y cuatro no. Se configuran cuatro hallazgos administrativos: dos con presunta incidencia fiscal por 56,1 millones y dos con presunta incidencia disciplinaria.",
+    "mejoramiento": "La entidad debe formular un plan de mejoramiento dentro del plazo de la contraloría que incluya el reintegro de los 38,5 millones al rubro de calidad, la conciliación de planillas antes de cada pago de transporte, el registro en almacén y la entrega documentada de la dotación, y la incorporación de los saldos. El seguimiento se hará en la siguiente auditoría."
+   },
+   "evaluaciones": [
+    {
+     "criterio": "Los recursos de calidad matrícula se incorporaron al presupuesto en un rubro con destinación específica",
+     "fuente": "Decreto 111 de 1996",
+     "resultado": "Cumple"
+    },
+    {
+     "criterio": "Los recursos se ejecutaron en actividades de mejoramiento de la calidad educativa",
+     "fuente": "Ley 715 de 2001, art. 15",
+     "resultado": "Cumple parcialmente"
+    },
+    {
+     "criterio": "No se financiaron gastos de funcionamiento de la administración con los recursos",
+     "fuente": "Ley 715 de 2001",
+     "resultado": "No cumple"
+    },
+    {
+     "criterio": "Los contratos financiados tienen estudios previos y análisis del sector",
+     "fuente": "Decreto 1082 de 2015",
+     "resultado": "Cumple"
+    },
+    {
+     "criterio": "La supervisión verificó la prestación del transporte escolar antes de cada pago",
+     "fuente": "Ley 1474 de 2011, arts. 83 y 84",
+     "resultado": "No cumple"
+    },
+    {
+     "criterio": "Los bienes adquiridos ingresaron a almacén y se entregaron a las sedes",
+     "fuente": "Manual de manejo de bienes",
+     "resultado": "No cumple"
+    },
+    {
+     "criterio": "Los saldos no comprometidos se incorporaron al presupuesto siguiente",
+     "fuente": "Decreto 111 de 1996",
+     "resultado": "No cumple"
+    },
+    {
+     "criterio": "La ejecución se reportó en CUIPO de forma oportuna y consistente",
+     "fuente": "Normas de reporte de la CGN",
+     "resultado": "Cumple"
+    },
+    {
+     "criterio": "Los recursos se manejaron en cuenta bancaria separada",
+     "fuente": "Ley 715 de 2001",
+     "resultado": "Cumple"
+    },
+    {
+     "criterio": "Los contratos se publicaron en SECOP II dentro del plazo",
+     "fuente": "Decreto 1082 de 2015",
+     "resultado": "Cumple"
+    }
+   ]
+  },
+  {
+   "tipo": "AD",
+   "codigo": "SRC-AD",
+   "materia": "Programa de Alimentación Escolar (PAE)",
+   "equipo": [
+    "L",
+    "P",
+    "C",
+    "F"
+   ],
+   "pasos": {
+    "AD1": "El PAE se seleccionó con los criterios del PT 02-AD, Hoja 1: importancia social, recursos comprometidos (1.150 millones), quejas ciudadanas sobre la zona rural y capacidad de la auditoría para agregar valor. Obtuvo la mayor calificación frente al transporte escolar y las vías terciarias.",
+    "AD2": "Asignación del 3 de agosto, declaraciones de independencia firmadas y comunicación de presentación del tema auditado (Modelo 05-AD) radicada en la secretaría de educación.",
+    "AD3": "Estudio previo (Modelo 04-AD) con la estructura del programa, los roles del operador y de la secretaría, las partes interesadas (rectores, padres y comité de alimentación escolar), los recursos y los resultados de 2024. Se confirmó que los problemas de oportunidad y de cobertura rural justifican la auditoría.",
+    "AD4": "Prueba de recorrido de la operación del PAE: selección del operador, programación de entregas, supervisión y pagos. Controles débiles en la programación de rutas rurales y en el control de calidad e inocuidad.",
+    "AD5": "Riesgos de auditoría calificados (selección del tema, definición de criterios y evidencia) con mitigaciones: validación de criterios con la entidad y triangulación de fuentes (planillas, encuestas y entrevistas).",
+    "AD6": "Importancia relativa por valor (1.150 millones, la mayor inversión propia en educación), por naturaleza (alimentación de menores) y por contexto (población rural vulnerable).",
+    "AD7": "Aspectos clave: oportunidad del inicio, cobertura rural, costo de la ración y supervisión. Problema: el programa no llega a tiempo ni por igual a todas las sedes. Objetivo con enfoque orientado a problemas.",
+    "AD8": "Tres preguntas de auditoría (cobertura y oportunidad; costo de la ración; supervisión y control), con criterios de los lineamientos técnicos del PAE, el plan de acción y el análisis del sector. Los criterios se discutieron con la secretaría de educación el 20 de agosto.",
+    "AD9": "Matriz de planeación con información requerida, fuentes, técnicas (revisión documental, análisis de planillas, comparación de precios, encuesta a 120 padres y entrevistas a 10 rectores), limitaciones y resultados esperados; revisada por el supervisor.",
+    "AD10": "Plan de trabajo y programa (Modelo 06-AD) con cronograma de seis semanas y responsables; aprobado en la mesa de trabajo del 13 de septiembre.",
+    "AD11": "Evidencia recolectada: planillas de 34 sedes, actas de pago, precios de referencia, 120 encuestas y 10 entrevistas. Análisis cuantitativo de cobertura y días de atención, y cualitativo de las entrevistas.",
+    "AD12": "Cinco observaciones con criterio, condición, causa y efecto: inicio tardío, precio de la ración, sedes rurales sin atención, supervisión insuficiente y focalización de beneficiarios.",
+    "AD13": "Conclusión por pregunta: cobertura cumplida, pero sin oportunidad ni equidad; costo por encima de la referencia; control insuficiente de la calidad e inocuidad. Cinco recomendaciones que atacan las causas.",
+    "AD14": "Informe con la estructura del Modelo 08-AD presentado en la reunión de cierre del 20 de octubre; la entidad aceptó las recomendaciones y pidió plazo para el plan de mejoramiento. Se retiró la observación de focalización con el cruce del SIMAT.",
+    "AD15": "Plan de mejoramiento con acciones, responsables, fechas e indicadores para cada hallazgo; seguimiento programado para el calendario escolar de 2026 con el PT 06-PF."
+   },
+   "revision_supervisor": [
+    {
+     "paso": "AD8",
+     "nota": "Las tres preguntas están bien formuladas. Asegúrense de que cada una tenga criterio y fuente en la matriz."
+    },
+    {
+     "paso": "AD13",
+     "nota": "Las recomendaciones son viables. Agreguen un indicador para medir cada una en el seguimiento."
+    }
+   ],
+   "no_aplica": {
+    "TE-04": "La entidad informa que el programa no tiene evaluaciones previas."
+   },
+   "observaciones": [
+    {
+     "titulo": "Inicio tardío del programa al comienzo del calendario escolar",
+     "eje": "Eficacia",
+     "cuantia": 0,
+     "presunto_detrimento": 0,
+     "incidencias": [
+      "A"
+     ],
+     "reincidente": false,
+     "referencia": "Pregunta 1",
+     "en_carta": true,
+     "decision": "Se mantiene",
+     "criterio": "Lineamientos técnicos administrativos del PAE: atención durante todo el calendario escolar; plan de acción 2025.",
+     "condicion": "El servicio inició 22 días hábiles después del comienzo del calendario escolar; se atendieron 158 de 180 días (87,8%).",
+     "causa": "El proceso de selección del operador se abrió en enero y se adjudicó en marzo.",
+     "efecto": "Cerca de 6.200 estudiantes sin complemento alimentario durante 22 días, con efecto en la permanencia escolar.",
+     "respuesta_entidad": "La aprobación de vigencias futuras para el contrato se demoró en el concejo.",
+     "analisis_respuesta": "La planeación debió iniciar en la vigencia anterior con vigencias futuras aprobadas a tiempo. Se mantiene."
+    },
+    {
+     "titulo": "Precio de la ración superior al precio de referencia",
+     "eje": "Economía",
+     "cuantia": 85.2,
+     "presunto_detrimento": 0,
+     "incidencias": [
+      "A"
+     ],
+     "reincidente": false,
+     "referencia": "Pregunta 2",
+     "en_carta": true,
+     "decision": "Se mantiene",
+     "criterio": "Principio de economía (Decreto Ley 403 de 2020, art. 3; Ley 80 de 1993, art. 25) y análisis del sector del PAE.",
+     "condicion": "El valor de la ración fue 8% superior al precio de referencia y al de municipios de la misma categoría; el mayor valor pagado asciende a 85,2 millones.",
+     "causa": "Estudio de mercado con tres cotizaciones sin contraste con precios de referencia.",
+     "efecto": "Menos raciones por cada peso invertido: con el sobrecosto se habrían financiado cerca de 12 días adicionales de atención.",
+     "respuesta_entidad": "Los precios incluyen el transporte a sedes rurales dispersas.",
+     "analisis_respuesta": "El análisis del sector ya incluye el transporte rural. Se mantiene; el presunto detrimento ya se trasladó en la AFGR de la vigencia (hallazgo 9), por lo que aquí se reporta sin incidencia fiscal adicional."
+    },
+    {
+     "titulo": "Sedes rurales dispersas sin atención en el primer semestre",
+     "eje": "Equidad",
+     "cuantia": 0,
+     "presunto_detrimento": 0,
+     "incidencias": [
+      "A",
+      "D"
+     ],
+     "reincidente": false,
+     "referencia": "Pregunta 1",
+     "en_carta": true,
+     "decision": "Se mantiene",
+     "criterio": "Lineamientos técnicos del PAE: priorización de la zona rural y de la población vulnerable.",
+     "condicion": "Seis de las 28 sedes rurales (21%), con 410 estudiantes, no recibieron el servicio durante el primer semestre.",
+     "causa": "El operador no incluyó rutas de distribución para las sedes de difícil acceso y la supervisión no lo exigió.",
+     "efecto": "La población más vulnerable recibió menos atención que la urbana.",
+     "respuesta_entidad": "Las sedes se incorporaron en el segundo semestre.",
+     "analisis_respuesta": "La incorporación tardía confirma la falta de atención en el primer semestre. Se mantiene."
+    },
+    {
+     "titulo": "Supervisión insuficiente de la calidad e inocuidad de los alimentos",
+     "eje": "Eficiencia",
+     "cuantia": 0,
+     "presunto_detrimento": 0,
+     "incidencias": [
+      "A",
+      "D"
+     ],
+     "reincidente": false,
+     "referencia": "Pregunta 3",
+     "en_carta": true,
+     "decision": "Se mantiene",
+     "criterio": "Ley 1474 de 2011, arts. 83 y 84; plan de supervisión del contrato SA-005-2025; lineamientos técnicos del PAE.",
+     "condicion": "Se hicieron 11 de las 24 visitas de supervisión programadas (45,8%) y no hay registros de control de temperatura ni de muestras de alimentos en 14 de las 28 sedes rurales.",
+     "causa": "Un solo supervisor para todo el contrato, sin apoyo técnico en nutrición.",
+     "efecto": "Riesgo para la salud de los estudiantes y falta de evidencia sobre la calidad del servicio pagado.",
+     "respuesta_entidad": "Se contratará un profesional de apoyo a la supervisión.",
+     "analisis_respuesta": "Es una medida futura. Se mantiene."
+    },
+    {
+     "titulo": "Beneficiarios sin verificación en el SIMAT",
+     "eje": "Eficacia",
+     "cuantia": 0,
+     "presunto_detrimento": 0,
+     "incidencias": [
+      "A"
+     ],
+     "reincidente": false,
+     "referencia": "Pregunta 1",
+     "en_carta": true,
+     "decision": "Retirada",
+     "criterio": "Lineamientos técnicos del PAE: focalización con la matrícula registrada en el SIMAT.",
+     "condicion": "La base de beneficiarios no mostraba cruce con la matrícula del SIMAT.",
+     "causa": "Falta de documentación del proceso de focalización.",
+     "efecto": "Riesgo de atender a estudiantes no matriculados.",
+     "respuesta_entidad": "Se anexa el cruce de la base de beneficiarios con el SIMAT de marzo y agosto de 2025.",
+     "analisis_respuesta": "El cruce acredita la focalización. Se retira."
+    }
+   ],
+   "expediente": [
+    {
+     "grupo": "Planeación",
+     "documento": "Memorando de asignación",
+     "fecha": "2026-08-03"
+    },
+    {
+     "grupo": "Planeación",
+     "documento": "Selección del tema (PT 01-AD y PT 02-AD, Hoja 1)",
+     "fecha": "2026-08-03"
+    },
+    {
+     "grupo": "Comunicaciones con la entidad",
+     "documento": "Comunicación de presentación del tema auditado (Modelo 05-AD)",
+     "fecha": "2026-08-04"
+    },
+    {
+     "grupo": "Papeles de trabajo",
+     "documento": "Estudio previo y conocimiento en detalle (Modelo 04-AD)",
+     "fecha": "2026-08-21"
+    },
+    {
+     "grupo": "Papeles de trabajo",
+     "documento": "Matriz de planeación (PT 02-AD, Hoja 5)",
+     "fecha": "2026-09-10"
+    },
+    {
+     "grupo": "Mesas de trabajo",
+     "documento": "Ayuda de memoria: aprobación del plan de trabajo",
+     "fecha": "2026-09-13"
+    },
+    {
+     "grupo": "Papeles de trabajo",
+     "documento": "Encuesta a padres de familia y entrevistas a rectores",
+     "fecha": "2026-09-30"
+    },
+    {
+     "grupo": "Informe y contradicción",
+     "documento": "Informe de auditoría de desempeño (Modelo 08-AD)",
+     "fecha": "2026-10-20"
+    },
+    {
+     "grupo": "Mesas de trabajo",
+     "documento": "Acta de la reunión de cierre con la entidad",
+     "fecha": "2026-10-20"
+    }
+   ],
+   "informe": {
+    "resumen": "La auditoría evaluó el desempeño del Programa de Alimentación Escolar (PAE) de San Rafael del Cauce en 2025. El programa atendió a 6.200 de 6.500 estudiantes programados, pero inició 22 días hábiles tarde, dejó sin atención a seis sedes rurales en el primer semestre y pagó la ración por encima del precio de referencia. La supervisión cumplió menos de la mitad de las visitas previstas. La eficacia promedio de las seis metas evaluadas fue de 73,5%. Se formulan cinco recomendaciones para mejorar la oportunidad, la equidad, la economía y el control del programa.",
+    "objetivo": "El PAE es la principal inversión propia del municipio en educación (1.150 millones en 2025) y concentra quejas ciudadanas sobre la entrega de raciones en la zona rural. El problema examinado fue si el programa llegó a tiempo y con calidad a la población priorizada, al menor costo posible.\n\nObjetivo: evaluar la eficacia, la economía, la eficiencia y la equidad del PAE en la vigencia 2025.",
+    "preguntas": "1. ¿El PAE atendió a la población escolar priorizada con la cobertura y la oportunidad previstas?\n2. ¿El costo de la ración guardó relación con los precios de referencia y con la calidad del servicio?\n3. ¿La supervisión y el control aseguraron la calidad e inocuidad de los alimentos?",
+    "alcance": "Vigencia 2025; contrato SA-005-2025 (1.150 millones), 34 sedes educativas (6 urbanas y 28 rurales) y 6.500 estudiantes priorizados. Entidad auditada: Municipio de San Rafael del Cauce, secretaría de educación.",
+    "metodologia": "Criterios: lineamientos técnicos administrativos del PAE, plan de acción 2025, análisis del sector del contrato y principios de la gestión fiscal del Decreto Ley 403 de 2020.\n\nTécnicas: revisión documental del contrato y de las actas, análisis de las planillas de entrega por sede, comparación de precios con municipios de la misma categoría, encuesta a 120 padres de familia y entrevistas a rectores de 10 sedes.",
+    "resultados": "Pregunta 1: la cobertura fue de 95,4% de los estudiantes programados, pero el servicio inició tarde (158 de 180 días) y seis sedes rurales no fueron atendidas en el primer semestre: la oportunidad y la equidad fueron insuficientes.\n\nPregunta 2: el valor de la ración fue 8% superior al de referencia (85,2 millones de mayor valor); el 78% de los padres encuestados calificó la calidad de las raciones como buena o aceptable.\n\nPregunta 3: se hicieron 11 de 24 visitas de supervisión y no hay registros de control de temperatura en la mitad de las sedes rurales; el comité de alimentación escolar sesionó dos de cuatro veces.",
+    "conclusiones": "El PAE cumplió su meta de cobertura, pero no fue oportuno ni equitativo en la zona rural, no fue económico en el costo de la ración y no tuvo un control suficiente de la calidad e inocuidad. La eficacia promedio de las metas evaluadas fue de 73,5%.",
+    "recomendaciones": "1. Adelantar la selección del operador con vigencias futuras aprobadas antes del cierre de la vigencia anterior.\n2. Incluir en el contrato rutas de distribución obligatorias para todas las sedes rurales.\n3. Usar los precios de referencia del análisis del sector como tope del estudio de mercado.\n4. Contar con apoyo técnico en nutrición para la supervisión y cumplir el plan de visitas.\n5. Sesionar el comité de alimentación escolar cada trimestre y publicar sus actas.",
+    "mejoramiento": "La entidad debe formular el plan de mejoramiento con acciones, responsables, fechas e indicadores para cada hallazgo. La contraloría hará el seguimiento con el PT 06-PF y verificará la efectividad de las acciones en el calendario escolar de 2026."
+   },
+   "evaluaciones": [
+    {
+     "meta": "Estudiantes atendidos por el PAE",
+     "fuente": "Plan de acción 2025",
+     "nota": "",
+     "programado": 6500,
+     "logrado": 6200
+    },
+    {
+     "meta": "Días de atención del calendario escolar",
+     "fuente": "Lineamientos técnicos del PAE",
+     "nota": "",
+     "programado": 180,
+     "logrado": 158
+    },
+    {
+     "meta": "Sedes rurales atendidas",
+     "fuente": "Plan de acción 2025",
+     "nota": "",
+     "programado": 28,
+     "logrado": 22
+    },
+    {
+     "meta": "Raciones entregadas",
+     "fuente": "Contrato SA-005-2025",
+     "nota": "",
+     "programado": 1170000,
+     "logrado": 979600
+    },
+    {
+     "meta": "Visitas de supervisión a los puntos de entrega",
+     "fuente": "Plan de supervisión del contrato",
+     "nota": "",
+     "programado": 24,
+     "logrado": 11
+    },
+    {
+     "meta": "Sesiones del comité de alimentación escolar",
+     "fuente": "Lineamientos técnicos del PAE",
+     "nota": "",
+     "programado": 4,
+     "logrado": 2
+    }
+   ]
+  }
+ ]
+}
