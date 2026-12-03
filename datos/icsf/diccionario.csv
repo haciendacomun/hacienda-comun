@@ -1,0 +1,18 @@
+sigla,indicador,dimension,formula,unidad,sentido,umbrales_de_lectura
+MA,Margen de ahorro corriente,Capacidad de ahorro,A_CTE / I_CTE × 100,%,"A mayor, mejor",< 0: desahorro | 0 a 20: débil | 20 a 40: aceptable | > 40: sólida
+CGN,Cobertura del gasto corriente,Cobertura,I_CTE / G_CTE,veces,"A mayor, mejor","< 1: insostenible | 1: equilibrio | 1 a 1,5: holgura estrecha | > 1,5: holgada"
+EG,Peso del gasto corriente,Estructura del gasto,G_CTE / I_CTE × 100,%,"A mayor, peor",> 100: el gasto supera el ingreso | 80 a 100: rigidez alta | 50 a 80: moderada | < 50: baja
+RAG,Razón ahorro / gasto corriente,Capacidad de ahorro,A_CTE / G_CTE × 100,%,"A mayor, mejor",< 0: desahorro | 0 a 50: baja | 50 a 100: media | > 100: alta
+TCI,Tasa de crecimiento anual del ingreso corriente,Dinámica,(I_CTE_t / I_CTE_t-1 − 1) × 100,%,"A mayor, mejor",Nominal: comparar con la inflación del periodo
+TCG,Tasa de crecimiento anual del gasto corriente,Dinámica,(G_CTE_t / G_CTE_t-1 − 1) × 100,%,De contexto,Nominal: comparar con TCI
+BC,Brecha de crecimiento,Disciplina de gasto,TCI_t − TCG_t,puntos porcentuales,"A mayor, mejor",> 0: el ingreso crece más rápido que el gasto | < 0: el gasto se acelera
+EGI,Elasticidad gasto-ingreso,Disciplina de gasto,TCG_t / TCI_t (solo si ambas son positivas),razón,"Menor que 1, mejor",< 1: gasto subelástico | > 1: gasto sobreelástico | n.i.: no interpretable
+IBI,Índice de base fija,Dinámica,V_t / V_primer año × 100,base 100,De contexto,100 en el primer año de la serie
+AAP,Ahorro acumulado del periodo,Desempeño del periodo,Suma de A_CTE de las cuatro vigencias,unidades de la base,"A mayor, mejor",< 0: desahorro acumulado
+MAP,Margen de ahorro del periodo,Desempeño del periodo,Suma A_CTE / suma I_CTE × 100,%,"A mayor, mejor",Mismos umbrales que MA
+VOL,Volatilidad del ahorro corriente,Estabilidad,Desviación estándar muestral de A_CTE / |media de A_CTE| × 100,%,"A menor, mejor",< 30: estable | 30 a 60: moderada | 60 a 100: alta | > 100: extrema
+ADS,Años en déficit corriente,Estabilidad,Número de vigencias del periodo con A_CTE < 0,años,"A menor, mejor",0: ningún déficit | 1 o más: alerta
+TCPA,Tasa de crecimiento promedio anual compuesta,Dinámica,((V_final / V_inicial)^(1/3) − 1) × 100,%,De contexto,Tres intervalos dentro de un periodo de cuatro años
+X*,Normalización min-max,Método,(X − X_mín) / (X_máx − X_mín) × 100; para EG se usa 100 menos el valor normalizado,0 a 100,—,Los extremos observados en la serie del departamento reciben 0 y 100
+ICSF,Índice compuesto de sostenibilidad financiera (original),Índice compuesto,"0,50 MA* + 0,25 CGN* + 0,25 EG*",0 a 100,"A mayor, mejor","I 0 a 25: crítica | II 25,1 a 50: baja | III 50,1 a 75: media | IV 75,1 a 100: alta"
+ICSF-A,Índice compuesto de sostenibilidad financiera ampliado,Índice compuesto,"0,50 MA* + 0,25 CGN* + 0,25 BC*",0 a 100,"A mayor, mejor",Mismos tramos que el ICSF
