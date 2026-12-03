@@ -1,0 +1,445 @@
+# yaml-language-server: $schema=./esquema.json
+protocolo: Hacienda Común – protocolo abierto de auditoría territorial
+version: 0.1.0
+fecha: '2026-12-03'
+estado: borrador
+licencia: CC-BY-SA-4.0
+autor:
+  nombre: Javier Enrique Polo Del Toro
+  orcid: https://orcid.org/0000-0001-8675-0002
+fuente:
+  titulo: Guía de Auditoría Territorial en el marco de las normas internacionales ISSAI – GAT versión
+    4.0
+  autores: Contraloría General de la República, contralorías territoriales y Auditoría General de la República,
+    en el marco del SINACOF
+  fecha: '2024-03-07'
+  aprobacion: Acta 02 del Consejo Nacional del SINACOF, 7 de marzo de 2024
+  url: https://www.contraloria.gov.co/es/control-fiscal/control-fiscal-micro-proceso-auditor/sinacof/guia-de-auditoria-territorial
+  nota: El protocolo cita la GAT por numerales y resume cada paso con palabras propias; no reproduce su
+    texto.
+tipo:
+  sigla: AFGR
+  nombre: Auditoría Financiera de Gestión y Resultados
+  capitulo_gat: Capítulo 2 de la GAT 4.0
+  modelo_informe: Modelo 11-AFGR
+  materia: Estados financieros, gestión presupuestal y gestión y resultados de la vigencia
+ejes:
+  nombre: Macroproceso
+  valores:
+  - Financiero
+  - Presupuestal
+  - Contractual
+  - Planeación y resultados
+  - Control fiscal interno
+etapas:
+- numero: 1
+  nombre: Conocimiento del sujeto
+  nombre_corto: Conocimiento del sujeto
+- numero: 2
+  nombre: Riesgos, materialidad y plan de trabajo
+  nombre_corto: Riesgos y plan
+- numero: 3
+  nombre: Ejecución e informe
+  nombre_corto: Ejecución e informe
+pasos:
+- id: A
+  etapa: 1
+  titulo: Asignación, independencia y comunicación
+  referencia_gat: num. 1.4.2.5 a 1.4.2.7
+  rol: L
+  registro: Memorando de asignación, Modelo 03-PF Declaración de independencia y Modelo 04-PF Presentación
+    de auditoría
+  que_hace: Recibe el memorando de asignación (objetivo, sujeto, vigencia, equipo, supervisor y plazo),
+    firma las declaraciones de independencia y radica la comunicación de inicio ante el representante
+    legal, con la solicitud de información.
+- id: B1
+  etapa: 1
+  titulo: Alcance
+  referencia_gat: num. 2.2.1.1
+  rol: L
+  registro: Documento de alcance
+  que_hace: Fija el sector central, la vigencia {V} y los dos macroprocesos (gestión financiera y gestión
+    presupuestal y resultados), explica qué agregados incluye o excluye y cómo trata los recursos de competencia
+    prevalente de la CGR, como el SGP y las regalías.
+- id: B2
+  etapa: 1
+  titulo: Entendimiento del sujeto
+  referencia_gat: num. 2.2.1.2
+  rol: E
+  registro: Documento de entendimiento (2 o 3 páginas)
+  que_hace: Describe la categoría, la población, la economía local, el plan de desarrollo, la estructura
+    de ingresos y los hechos relevantes de {V}. Si población e ICLD no coinciden, la categoría la fijan
+    los ICLD. El entendimiento debe producir señales de riesgo, no solo describir el municipio.
+  documentos:
+  - PL-01
+  - PL-02
+  - PL-03
+- id: B3
+  etapa: 1
+  titulo: Control interno y auditoría interna
+  referencia_gat: num. 2.2.1.3
+  rol: C
+  registro: Resumen FURAG, control interno contable y mapa de riesgos
+  que_hace: Resume el índice de desempeño institucional, la evaluación del control interno contable y
+    los informes de la oficina de control interno; revisa si el mapa de riesgos incluye riesgos fiscales.
+  documentos:
+  - CO-02
+  - CI-01
+  - CI-02
+- id: B4
+  etapa: 1
+  titulo: Indicadores financieros
+  referencia_gat: num. 2.2.1.4
+  rol: F
+  registro: Modelo 03-AFGR Análisis horizontal y vertical y 06-AFGR Análisis de indicadores financieros
+  que_hace: Hace el análisis horizontal y vertical de los estados financieros {V-1}-{V}, calcula los indicadores
+    con una lectura de cada uno (incluidos los de deuda de la Ley 358 de 1997) y concilia los ingresos
+    contables con los presupuestales y las cuentas por pagar con las obligaciones.
+  documentos:
+  - CR-01
+  - CR-03
+  - CO-04
+- id: B5
+  etapa: 1
+  titulo: Entendimiento por macroprocesos
+  referencia_gat: num. 2.2.1.5
+  rol: P
+  registro: Tabla de procesos, cuentas y rubros
+  que_hace: Lista los procesos de cada macroproceso, sus cuentas o rubros significativos y quién los ejecuta.
+- id: B6
+  etapa: 1
+  titulo: Plan de mejoramiento y cuenta rendida
+  referencia_gat: num. 2.2.1.6
+  rol: C
+  registro: PT 01-AFGR Evaluación de la información de la cuenta rendida y PT 06-PF Evaluación del plan
+    de mejoramiento
+  que_hace: Obtiene el último informe de auditoría y el plan de mejoramiento, y hace una evaluación preliminar
+    de la cuenta rendida; la calificación final queda para la Etapa 3.
+  documentos:
+  - CR-06
+  - CI-03
+- id: B7
+  etapa: 2
+  titulo: Procesos clave, riesgos y diseño del control
+  referencia_gat: num. 2.2.1.7
+  rol: C
+  registro: PT 04-AFGR Matriz de planeación de la auditoría y evaluación de gestión · Hoja 1. Prueba de
+    recorrido – Riesgos
+  que_hace: Recorre cada proceso con la información de la entidad (procedimientos, manuales, flujos y
+    entrevistas) y redacta los riesgos fiscales con fuente, control identificado y calificación. El riesgo
+    combinado sale de confrontar el riesgo inherente con el diseño del control.
+  documentos:
+  - CI-02
+- id: B8
+  etapa: 2
+  titulo: Estrategia y riesgo de auditoría
+  referencia_gat: num. 2.2.1.8 y 1.3.2.5
+  rol: L
+  registro: PT 04-AFGR Matriz de planeación de la auditoría y evaluación de gestión · Hoja 2. Riesgo de
+    auditoría
+  que_hace: 'Califica la probabilidad y el impacto de los factores del riesgo de auditoría, define mitigaciones
+    concretas y una estrategia coherente con el riesgo combinado: a mayor riesgo combinado, más pruebas
+    sustantivas.'
+- id: B9
+  etapa: 2
+  titulo: Materialidad
+  referencia_gat: num. 2.2.1.9
+  rol: F
+  registro: PT 04-AFGR Matriz de planeación de la auditoría y evaluación de gestión · Hojas 3. Materialidad
+    financiera y 4. Materialidad presupuestal
+  que_hace: Compara al menos dos bases, elige una y la justifica por el usuario del informe; fija la materialidad
+    de ejecución, el umbral de errores insignificantes y los hechos materiales por su naturaleza, por
+    separado para el macroproceso financiero y el presupuestal.
+- id: B10
+  etapa: 2
+  titulo: Enfoque y procedimientos
+  referencia_gat: num. 2.2.1.10
+  rol: L
+  registro: PT 04-AFGR Matriz de planeación de la auditoría y evaluación de gestión · Hoja 5. Procedimientos
+    de auditoría
+  que_hace: Asigna a cada riesgo alto o medio al menos un procedimiento sustantivo, con su criterio, su
+    fuente de datos, su responsable y los días del cronograma en que se ejecuta.
+- id: B11
+  etapa: 2
+  titulo: Muestreo
+  referencia_gat: num. 2.2.1.11
+  rol: C
+  registro: PT 08-PF Aplicativo de muestreo
+  que_hace: Define el universo desde SECOP II y CUIPO y selecciona una muestra dirigida por riesgo y valor,
+    explicando el criterio y la cobertura.
+  documentos:
+  - CR-05
+- id: B12
+  etapa: 2
+  titulo: Plan de trabajo y programa
+  referencia_gat: num. 2.2.1.12 y 1.4.1.4
+  rol: L
+  registro: PT 07-PF Conocimiento – Plan de trabajo y programa, Modelo 09-PF Cronograma y Modelo 12-PF
+    Ayuda de memoria
+  que_hace: Redacta el objetivo general y los específicos, consolida materialidad y muestra, y arma el
+    cronograma con responsables, fechas, horas por integrante y productos. Se aprueba en la mesa de trabajo,
+    donde también se analiza el riesgo de fraude.
+- id: E1
+  etapa: 3
+  titulo: Procedimientos generales
+  referencia_gat: num. 2.2.2.1 y 2.2.2.4 a 2.2.2.7
+  rol: F
+  registro: Pruebas de saldos iniciales, partes vinculadas, hechos posteriores y estimaciones; Modelo
+    08-AFGR Carta de salvaguarda
+  que_hace: Compara los saldos de cierre {V-1} con los de apertura {V}, identifica partes vinculadas,
+    revisa hechos posteriores al cierre, evalúa las estimaciones contables y solicita la carta de salvaguarda
+    firmada por el representante legal.
+  documentos:
+  - CR-01
+  - CR-02
+  - CO-03
+  - MU-02
+- id: E2
+  etapa: 3
+  titulo: Pruebas a los macroprocesos financiero y presupuestal
+  referencia_gat: num. 2.2.2 y 1.4.1.7
+  rol: F
+  registro: PT 04-AFGR Matriz de planeación de la auditoría y evaluación de gestión · Hoja 5. Procedimientos
+    de auditoría y matriz de hallazgos
+  que_hace: 'Ejecuta los procedimientos de la Hoja 5 del PT 04-AFGR y estructura cada diferencia como
+    observación: criterio, condición, causa, efecto y presunta incidencia. Cada observación se registra
+    en la matriz de hallazgos.'
+  documentos:
+  - CR-02
+  - CR-03
+  - CR-04
+  - MU-01
+- id: E3
+  etapa: 3
+  titulo: Gestión contractual
+  referencia_gat: num. 2.2.2.9.2
+  rol: C
+  registro: PT 04-AFGR Matriz de planeación de la auditoría y evaluación de gestión · Hoja 6. Gestión
+    contractual
+  que_hace: Califica cada contrato de la muestra de 0 a 100 en eficacia, eficiencia y economía y promedia
+    ponderando por valor.
+  documentos:
+  - CR-05
+  - MU-01
+- id: E4
+  etapa: 3
+  titulo: Planeación y resultados
+  referencia_gat: num. 2.2.2.9.2
+  rol: P
+  registro: PT 04-AFGR Matriz de planeación de la auditoría y evaluación de gestión · Hoja 7. Planeación
+    y resultados
+  que_hace: Para cada meta seleccionada calcula la eficacia (logrado sobre programado) y la eficiencia
+    (eficacia sobre el porcentaje de recursos obligados).
+  documentos:
+  - PL-03
+- id: E5
+  etapa: 3
+  titulo: Opinión sobre los estados financieros
+  referencia_gat: num. 2.2.3.1.1
+  rol: F
+  registro: PT 04-AFGR Matriz de planeación de la auditoría y evaluación de gestión · Hoja 8. Análisis
+    de hallazgos opinión financiera
+  que_hace: Suma incorrecciones e imposibilidades, las compara con la materialidad de planeación y decide
+    el tipo de opinión según la naturaleza del hecho y su efecto generalizado.
+  documentos:
+  - CR-01
+  - CO-01
+- id: E6
+  etapa: 3
+  titulo: Concepto presupuestal y de resultados
+  referencia_gat: num. 2.2.3.1.2
+  rol: P
+  registro: PT 04-AFGR Matriz de planeación de la auditoría y evaluación de gestión · Hoja 9. Análisis
+    de hallazgos concepto presupuestal
+  que_hace: Integra la gestión presupuestal y la gestión y resultados en el concepto consolidado, después
+    de analizar la respuesta de la entidad.
+  documentos:
+  - CR-03
+  - CR-04
+  - PL-01
+  - PL-02
+- id: E7
+  etapa: 3
+  titulo: Control fiscal interno, cuenta, plan de mejoramiento y fenecimiento
+  referencia_gat: num. 2.2.2.3, 2.2.3.2 y 1.4.1.3
+  rol: C
+  registro: PT 04-AFGR Matriz de planeación de la auditoría y evaluación de gestión · Hojas 1 y 10. Fenecimiento;
+    PT 01-AFGR y PT 06-PF
+  que_hace: Califica el control fiscal interno (25% diseño y 75% eficiencia, escala de 1 a 3), la cuenta
+    y el plan de mejoramiento, y concluye sobre el fenecimiento con la opinión y el concepto consolidado.
+  documentos:
+  - CR-06
+  - CI-01
+  - CI-03
+- id: E8
+  etapa: 3
+  titulo: Carta de observaciones e informe final
+  referencia_gat: num. 2.2.3.3
+  rol: L
+  registro: Modelo 09-AFGR Carta de observaciones, matriz de hallazgos, Modelo 11-AFGR Informe final y
+    Modelo 14-PF Traslado de hallazgos
+  que_hace: Entrega la carta de observaciones, analiza la respuesta de la entidad y decide si cada observación
+    se mantiene o se retira, consolida la matriz de hallazgos, redacta el informe con la estructura del
+    Modelo 11-AFGR y prepara los traslados de los hallazgos con presunta incidencia.
+solicitud_informacion:
+- codigo: CR-01
+  grupo: Cuenta rendida
+  documento: Estados financieros comparativos de la vigencia y la anterior, con sus notas y revelaciones
+  fuente: Cuenta rendida (SIA Contralorías) y CHIP de la CGN
+  pasos:
+  - B4
+  - E1
+  - E5
+- codigo: CR-02
+  grupo: Cuenta rendida
+  documento: Libro mayor y balances, sin cierre y con cierre de la vigencia
+  fuente: Entidad
+  pasos:
+  - E1
+  - E2
+- codigo: CR-03
+  grupo: Cuenta rendida
+  documento: Ejecuciones presupuestales de ingresos y gastos con sus modificaciones
+  fuente: Cuenta rendida y CUIPO (CHIP)
+  pasos:
+  - B4
+  - E2
+  - E6
+- codigo: CR-04
+  grupo: Cuenta rendida
+  documento: 'Actas de cierre presupuestal: reservas, cuentas por pagar y vigencias futuras'
+  fuente: Entidad
+  pasos:
+  - E2
+  - E6
+- codigo: CR-05
+  grupo: Cuenta rendida
+  documento: Relación de la contratación celebrada y ejecutada en la vigencia
+  fuente: SIA Observa y SECOP
+  pasos:
+  - B11
+  - E3
+- codigo: CR-06
+  grupo: Cuenta rendida
+  documento: 'Evaluación de la información de la cuenta rendida: oportunidad, suficiencia y calidad'
+  fuente: Contraloría (PT 01-AFGR)
+  pasos:
+  - B6
+  - E7
+- codigo: PL-01
+  grupo: Planeación y presupuesto
+  documento: 'Presupuesto aprobado: acuerdo u ordenanza y decreto de liquidación'
+  fuente: Entidad
+  pasos:
+  - B2
+  - E6
+- codigo: PL-02
+  grupo: Planeación y presupuesto
+  documento: Marco Fiscal de Mediano Plazo, Plan Financiero, POAI y Plan Anual de Adquisiciones
+  fuente: Entidad
+  pasos:
+  - B2
+  - E6
+- codigo: PL-03
+  grupo: Planeación y presupuesto
+  documento: Plan de desarrollo, plan indicativo, plan de acción y su seguimiento de metas
+  fuente: Entidad
+  pasos:
+  - B2
+  - E4
+- codigo: CO-01
+  grupo: Contabilidad
+  documento: Manual de políticas contables vigente y sus actualizaciones
+  fuente: Entidad
+  pasos:
+  - E5
+- codigo: CO-02
+  grupo: Contabilidad
+  documento: Informe de evaluación del control interno contable
+  fuente: CHIP de la CGN
+  pasos:
+  - B3
+- codigo: CO-03
+  grupo: Contabilidad
+  documento: Relación de procesos judiciales, contingencias y provisiones
+  fuente: Entidad
+  pasos:
+  - E1
+- codigo: CO-04
+  grupo: Contabilidad
+  documento: Saldo y servicio de la deuda pública e indicadores de la Ley 358 de 1997
+  fuente: Entidad y CHIP
+  pasos:
+  - B4
+- codigo: CI-01
+  grupo: Control interno
+  documento: Informes de la oficina de control interno y resultados del FURAG
+  fuente: Entidad y Función Pública
+  pasos:
+  - B3
+  - E7
+- codigo: CI-02
+  grupo: Control interno
+  documento: Mapa de riesgos institucional y de corrupción
+  fuente: Entidad
+  pasos:
+  - B3
+  - B7
+- codigo: CI-03
+  grupo: Control interno
+  documento: Último informe de auditoría y plan de mejoramiento vigente con su avance
+  fuente: Contraloría y entidad
+  pasos:
+  - B6
+  - E7
+- codigo: MU-01
+  grupo: Muestra
+  documento: Expedientes de los contratos y comprobantes de la muestra
+  fuente: Entidad y SECOP II
+  pasos:
+  - E2
+  - E3
+- codigo: MU-02
+  grupo: Muestra
+  documento: Carta de salvaguarda firmada por el representante legal (Modelo 08-AFGR)
+  fuente: Representante legal
+  pasos:
+  - E1
+pronunciamientos:
+- clave: opinion_estados_financieros
+  nombre: Opinión sobre los estados financieros
+  paso: E5
+  opciones:
+  - Limpia o sin salvedades
+  - Con salvedades
+  - Negativa o adversa
+  - Abstención
+- clave: concepto_presupuestal
+  nombre: Concepto sobre la gestión presupuestal
+  paso: E6
+  opciones:
+  - Razonable
+  - Con salvedades
+  - No razonable
+  - Abstención
+- clave: gestion_resultados
+  nombre: Concepto sobre la gestión y los resultados
+  paso: E6
+  opciones:
+  - Favorable
+  - Con observaciones
+  - Desfavorable
+- clave: concepto_consolidado
+  nombre: Concepto consolidado presupuestal y de gestión y resultados
+  paso: E6
+  opciones:
+  - Favorable
+  - Con salvedades
+  - Desfavorable
+  - Abstención
+- clave: fenecimiento
+  nombre: Fenecimiento de la cuenta
+  paso: E7
+  opciones:
+  - Fenece
+  - No fenece

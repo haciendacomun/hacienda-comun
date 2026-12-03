@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://haciendacomun.org/protocolo/esquema.json",
+  "title": "Hacienda Común – esquema de un tipo de auditoría del protocolo",
+  "type": "object",
+  "required": ["protocolo", "version", "fecha", "estado", "licencia", "autor", "fuente", "tipo", "ejes", "etapas", "pasos", "solicitud_informacion"],
+  "properties": {
+    "protocolo": {"type": "string"},
+    "version": {"type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$"},
+    "fecha": {"type": "string"},
+    "estado": {"enum": ["borrador", "revisado", "estable"]},
+    "licencia": {"const": "CC-BY-SA-4.0"},
+    "autor": {
+      "type": "object", "required": ["nombre"],
+      "properties": {"nombre": {"type": "string"}, "orcid": {"type": "string", "format": "uri"}}
+    },
+    "fuente": {
+      "type": "object", "required": ["titulo", "autores", "fecha"],
+      "properties": {"titulo": {"type": "string"}, "autores": {"type": "string"}, "fecha": {"type": "string"}, "aprobacion": {"type": "string"}, "url": {"type": "string", "format": "uri"}, "nota": {"type": "string"}}
+    },
+    "tipo": {
+      "type": "object", "required": ["sigla", "nombre", "capitulo_gat", "modelo_informe", "materia"],
+      "properties": {
+        "sigla": {"enum": ["AFGR", "AC", "AD"]},
+        "nombre": {"type": "string"}, "capitulo_gat": {"type": "string"},
+        "modelo_informe": {"type": "string"}, "materia": {"type": "string"}
+      }
+    },
+    "ejes": {
+      "type": "object", "required": ["nombre", "valores"],
+      "properties": {"nombre": {"type": "string"}, "valores": {"type": "array", "items": {"type": "string"}, "minItems": 1}}
+    },
+    "etapas": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "required": ["numero", "nombre"],
+        "properties": {"numero": {"type": "integer", "minimum": 1}, "nombre": {"type": "string"}, "nombre_corto": {"type": "string"}}
+      }
+    },
+    "pasos": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "etapa", "titulo", "referencia_gat", "rol", "registro", "que_hace"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"type": "string", "pattern": "^[A-Z]+[0-9]*$"},
+          "etapa": {"type": "integer", "minimum": 1},
+          "titulo": {"type": "string"},
+          "referencia_gat": {"type": "string"},
+          "rol": {"enum": ["L", "F", "P", "C", "E"]},
+          "registro": {"type": "string"},
+          "que_hace": {"type": "string"},
+          "criterio_calidad": {"type": "string"},
+          "documentos": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "solicitud_informacion": {
+      "type": "array",
+      "items": {
+        "type": "object", "required": ["codigo", "grupo", "documento", "fuente", "pasos"],
+        "additionalProperties": false,
+        "properties": {
+          "codigo": {"type": "string", "pattern": "^[A-Z]{2}-\\d{2}$"},
+          "grupo": {"type": "string"}, "documento": {"type": "string"}, "fuente": {"type": "string"},
+          "pasos": {"type": "array", "items": {"type": "string"}, "minItems": 1}
+        }
+      }
+    },
+    "pronunciamientos": {
+      "type": "array",
+      "items": {
+        "type": "object", "required": ["clave", "nombre", "paso", "opciones"],
+        "properties": {
+          "clave": {"type": "string"}, "nombre": {"type": "string"}, "paso": {"type": "string"},
+          "opciones": {"type": "array", "items": {"type": "string"}, "minItems": 2}
+        }
+      }
+    },
+    "resultado_por_criterio": {"type": "array", "items": {"type": "string"}},
+    "informe": {
+      "type": "array",
+      "items": {
+        "type": "object", "required": ["clave", "seccion", "contenido"],
+        "properties": {"clave": {"type": "string"}, "seccion": {"type": "string"}, "contenido": {"type": "string"}}
+      }
+    }
+  }
+}

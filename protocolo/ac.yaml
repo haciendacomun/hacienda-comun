@@ -1,0 +1,333 @@
+# yaml-language-server: $schema=./esquema.json
+protocolo: Hacienda Común – protocolo abierto de auditoría territorial
+version: 0.1.0
+fecha: '2026-12-03'
+estado: borrador
+licencia: CC-BY-SA-4.0
+autor:
+  nombre: Javier Enrique Polo Del Toro
+  orcid: https://orcid.org/0000-0001-8675-0002
+fuente:
+  titulo: Guía de Auditoría Territorial en el marco de las normas internacionales ISSAI – GAT versión
+    4.0
+  autores: Contraloría General de la República, contralorías territoriales y Auditoría General de la República,
+    en el marco del SINACOF
+  fecha: '2024-03-07'
+  aprobacion: Acta 02 del Consejo Nacional del SINACOF, 7 de marzo de 2024
+  url: https://www.contraloria.gov.co/es/control-fiscal/control-fiscal-micro-proceso-auditor/sinacof/guia-de-auditoria-territorial
+  nota: El protocolo cita la GAT por numerales y resume cada paso con palabras propias; no reproduce su
+    texto.
+tipo:
+  sigla: AC
+  nombre: Auditoría de Cumplimiento
+  capitulo_gat: Capítulo 4 de la GAT 4.0
+  modelo_informe: Informe de auditoría de cumplimiento
+  materia: Asunto o materia a auditar (por ejemplo, recursos del SGP para educación)
+ejes:
+  nombre: Aspecto evaluado
+  valores:
+  - Cumplimiento normativo
+  - Contratación
+  - Recursos y presupuesto
+  - Control interno
+etapas:
+- numero: 1
+  nombre: 'Planeación: materia, criterios y entidad'
+  nombre_corto: Materia y criterios
+- numero: 2
+  nombre: 'Planeación: riesgos, materialidad y programa'
+  nombre_corto: Riesgos y programa
+- numero: 3
+  nombre: Ejecución e informe
+  nombre_corto: Ejecución e informe
+pasos:
+- id: AC1
+  etapa: 1
+  titulo: Asignación, independencia y comunicación de inicio
+  referencia_gat: num. 4.1.5.2 y 4.2.1
+  rol: L
+  registro: Memorando de asignación, Modelos 03-PF, 04-PF y 05-AC
+  que_hace: Recibe el memorando de asignación, confirma el alcance y los límites en términos de cumplimiento,
+    firma las declaraciones de independencia, comunica el inicio con la presentación del equipo y remite
+    el modelo de carta de salvaguarda para la firma del representante legal.
+  criterio_calidad: El objetivo general y los específicos coinciden con el memorando; cada integrante
+    firmó su declaración; la comunicación de inicio indica la información que se solicitará y el plazo
+    para entregarla.
+  documentos:
+  - MU-02
+- id: AC2
+  etapa: 1
+  titulo: Comprensión de la materia o asunto a auditar
+  referencia_gat: num. 4.2.1.1
+  rol: L
+  registro: PT 01-AC · Hoja 1 Conocimiento del tema
+  que_hace: 'Explica las razones que originaron la auditoría y describe la materia: si es cuantitativa
+    (recursos, contratos, pagos) o cualitativa (prestación de un servicio), cómo se mide y qué periodo
+    cubre.'
+  criterio_calidad: La materia es identificable y mensurable, está ligada a la gestión fiscal y permite
+    obtener evidencia suficiente para una conclusión.
+  documentos:
+  - EN-03
+  - CI-03
+  - CI-04
+- id: AC3
+  etapa: 1
+  titulo: Fuentes de criterio y criterios de auditoría
+  referencia_gat: num. 4.2.1.2
+  rol: E
+  registro: PT 01-AC · Hoja 1 · matriz de criterios
+  que_hace: Identifica las normas que regulan la materia (Constitución, leyes, decretos, actos de la entidad,
+    contratos o convenios) y de cada una extrae el criterio concreto contra el que se comparará la condición.
+  criterio_calidad: Cada criterio cita la norma y el artículo, es pertinente para el objetivo y se puede
+    verificar con evidencia.
+  documentos:
+  - EN-02
+- id: AC4
+  etapa: 1
+  titulo: Entendimiento de la entidad y su entorno
+  referencia_gat: num. 4.2.1.3
+  rol: E
+  registro: PT 01-AC · Hoja 1 Conocimiento del tema
+  que_hace: Documenta misión, estructura, normas de creación, atribuciones legales, información financiera
+    y presupuestal y principales proyectos relacionados con la materia, con la cuenta rendida y los sistemas
+    oficiales como fuentes.
+  criterio_calidad: El entendimiento cita sus fuentes con fecha de consulta y deja señales de riesgo que
+    se usan en la Etapa 2.
+  documentos:
+  - EN-01
+  - CR-01
+- id: AC5
+  etapa: 2
+  titulo: Identificación de riesgos, incluido el de fraude
+  referencia_gat: num. 4.2.1.4
+  rol: C
+  registro: PT 01-AC · Hoja 2 Prueba de recorrido – Riesgos
+  que_hace: Con base en los criterios y el alcance, identifica y valora los riesgos de incumplimiento
+    y los factores de riesgo de fraude (subsidios, contratación, actuación de funcionarios, informes con
+    errores intencionados).
+  criterio_calidad: Cada riesgo tiene causa, fuente y valoración; los riesgos de fraude se tratan por
+    separado y tienen una respuesta prevista.
+  documentos:
+  - CI-01
+  - CI-03
+  - CI-04
+- id: AC6
+  etapa: 2
+  titulo: Control interno relacionado con la materia
+  referencia_gat: num. 4.2.1.5 · Anexo 03-AC
+  rol: C
+  registro: PT 01-AC · Hoja 2 · prueba de recorrido
+  que_hace: Recorre el proceso, documenta los controles relevantes y evalúa su diseño y efectividad para
+    confrontar el riesgo inherente y obtener el riesgo combinado.
+  criterio_calidad: La prueba de recorrido está documentada con soportes y la calificación de los controles
+    explica el riesgo combinado de cada riesgo.
+  documentos:
+  - EN-04
+  - CI-01
+- id: AC7
+  etapa: 2
+  titulo: Riesgo de auditoría y materialidad
+  referencia_gat: num. 4.2.1.6 y 4.2.1.7 · Anexo 04-AC
+  rol: L
+  registro: PT 01-AC · Hojas 3 Riesgo de auditoría y 4 Materialidad
+  que_hace: Califica los factores del riesgo de auditoría y fija la materialidad cuantitativa y cualitativa
+    que se usará para decidir el concepto, teniendo en cuenta la naturaleza, la sensibilidad y el interés
+    público de la materia.
+  criterio_calidad: La materialidad está justificada por el usuario del informe y distingue lo cuantitativo
+    de lo cualitativo; el riesgo de auditoría tiene mitigaciones concretas.
+- id: AC8
+  etapa: 2
+  titulo: Muestreo
+  referencia_gat: num. 4.2.1.8
+  rol: F
+  registro: PT 08-PF Aplicativo de muestreo
+  que_hace: Define el universo de la materia (contratos, pagos, beneficiarios o actos) y selecciona la
+    muestra estadística o dirigida por riesgo, explicando el criterio y la cobertura.
+  criterio_calidad: El universo está conciliado con la fuente y la muestra responde a los riesgos altos
+    y medios.
+  documentos:
+  - CR-02
+- id: AC9
+  etapa: 2
+  titulo: Estrategia, plan de trabajo y programa
+  referencia_gat: num. 4.2.1.9 y 1.4.1.4
+  rol: L
+  registro: PT 07-PF, Modelo 09-PF y Modelo 12-PF
+  que_hace: Formula la estrategia (objetivos, alcance, materialidad específica y enfoque), asigna procedimientos
+    a cada riesgo con su criterio y responsable, arma el cronograma y lo aprueba en mesa de trabajo, con
+    ayuda de memoria.
+  criterio_calidad: Cada riesgo alto o medio tiene al menos un procedimiento con criterio, fuente, responsable
+    y fecha; la aprobación queda en ayuda de memoria.
+- id: AC10
+  etapa: 3
+  titulo: Validación de información y evidencia
+  referencia_gat: num. 4.2.2.1 a 4.2.2.3
+  rol: E
+  registro: Papeles de trabajo de los procedimientos
+  que_hace: Valida la información recibida contra sus fuentes, ejecuta los procedimientos del programa
+    y documenta la evidencia suficiente y apropiada en papeles de trabajo referenciados.
+  criterio_calidad: Cada procedimiento tiene papel de trabajo con referencia, fuente, conclusión y responsable.
+  documentos:
+  - EN-03
+  - CR-01
+  - CI-02
+  - MU-01
+- id: AC11
+  etapa: 3
+  titulo: Observaciones y hallazgos
+  referencia_gat: num. 4.2.2.4
+  rol: C
+  registro: Matriz de hallazgos
+  que_hace: Estructura cada incumplimiento como observación con criterio, condición, causa, efecto y presunta
+    incidencia, y la registra en la Matriz de hallazgos.
+  criterio_calidad: Los cuatro atributos están completos y la presunta incidencia se sustenta en la evidencia.
+- id: AC12
+  etapa: 3
+  titulo: Carta de observaciones y análisis de respuestas
+  referencia_gat: num. 4.2.3.1 y 4.2.3.2
+  rol: L
+  registro: Carta de observaciones o informe preliminar
+  que_hace: Comunica las observaciones a la entidad para el derecho de contradicción, analiza cada respuesta
+    y decide en mesa de trabajo si la observación se mantiene o se retira.
+  criterio_calidad: Cada decisión explica por qué la respuesta desvirtúa o no la observación.
+- id: AC13
+  etapa: 3
+  titulo: Concepto sobre el cumplimiento
+  referencia_gat: num. 4.2.3.3.2
+  rol: L
+  registro: PT 01-AC · Hoja 4 Materialidad e incidencia en el concepto
+  que_hace: 'Con la materialidad y los incumplimientos confirmados decide el concepto: sin reservas, con
+    reserva, adverso o abstención, según el escenario de seguridad razonable o limitada.'
+  criterio_calidad: El concepto es coherente con la materialidad y su párrafo sigue la redacción de la
+    GAT.
+- id: AC14
+  etapa: 3
+  titulo: Informe final, plan de mejoramiento y traslados
+  referencia_gat: num. 4.2.3.3 y 4.2.3.4
+  rol: L
+  registro: Informe final y Modelo 14-PF
+  que_hace: Redacta el informe final con objetivo, alcance, criterios, concepto y hallazgos; prepara los
+    traslados de hallazgos con presunta incidencia y deja definido el plan de mejoramiento y su seguimiento.
+  criterio_calidad: El informe responde a los objetivos, cada hallazgo tiene su traslado cuando corresponde
+    y el plan de mejoramiento ataca las causas.
+solicitud_informacion:
+- codigo: EN-01
+  grupo: Entidad y materia
+  documento: Normas de creación, estructura y manual de funciones relacionados con la materia
+  fuente: Entidad
+  pasos:
+  - AC4
+- codigo: EN-02
+  grupo: Entidad y materia
+  documento: 'Normativa aplicable a la materia: leyes, decretos, actos internos, contratos o convenios'
+  fuente: Entidad y equipo auditor
+  pasos:
+  - AC3
+- codigo: EN-03
+  grupo: Entidad y materia
+  documento: Actos administrativos y decisiones relacionados con la materia en el periodo auditado
+  fuente: Entidad
+  pasos:
+  - AC2
+  - AC10
+- codigo: EN-04
+  grupo: Entidad y materia
+  documento: Procedimientos, manuales y flujos del proceso auditado
+  fuente: Entidad
+  pasos:
+  - AC6
+- codigo: CR-01
+  grupo: Cuenta rendida
+  documento: Ejecución presupuestal y financiera de los recursos de la materia
+  fuente: Cuenta rendida y CUIPO (CHIP)
+  pasos:
+  - AC4
+  - AC10
+- codigo: CR-02
+  grupo: Cuenta rendida
+  documento: Relación de contratos y convenios de la materia
+  fuente: SIA Observa y SECOP
+  pasos:
+  - AC8
+- codigo: CI-01
+  grupo: Control interno
+  documento: Informes de control interno y mapa de riesgos del proceso
+  fuente: Entidad
+  pasos:
+  - AC5
+  - AC6
+- codigo: CI-02
+  grupo: Control interno
+  documento: Informes de supervisión, interventoría o seguimiento del programa o recurso
+  fuente: Entidad
+  pasos:
+  - AC10
+- codigo: CI-03
+  grupo: Control interno
+  documento: Auditorías anteriores sobre la materia y plan de mejoramiento vigente
+  fuente: Contraloría y entidad
+  pasos:
+  - AC2
+  - AC5
+- codigo: CI-04
+  grupo: Control interno
+  documento: Peticiones, quejas y denuncias relacionadas con la materia
+  fuente: Contraloría y entidad
+  pasos:
+  - AC2
+  - AC5
+- codigo: MU-01
+  grupo: Muestra
+  documento: Expedientes y soportes de las operaciones de la muestra
+  fuente: Entidad y SECOP II
+  pasos:
+  - AC10
+- codigo: MU-02
+  grupo: Muestra
+  documento: Carta de salvaguarda firmada por el representante legal (Modelo 05-AC)
+  fuente: Representante legal
+  pasos:
+  - AC1
+pronunciamientos:
+- clave: concepto
+  nombre: Concepto sobre el cumplimiento
+  paso: AC13
+  opciones:
+  - Sin reservas
+  - Con reservas
+  - Adverso
+  - Abstención
+- clave: seguridad
+  nombre: Escenario de seguridad
+  paso: AC13
+  opciones:
+  - Seguridad razonable
+  - Seguridad limitada
+resultado_por_criterio:
+- Cumple
+- Cumple parcialmente
+- No cumple
+- Sin evidencia suficiente
+informe:
+- clave: objetivo
+  seccion: Objetivo general y objetivos específicos
+  contenido: Tomados del memorando de asignación y validados en la planeación (paso AC1).
+- clave: alcance
+  seccion: Alcance y periodo auditado
+  contenido: 'Extensión y límites de la auditoría: periodo, recursos, operaciones y entidades incluidas.'
+- clave: criterios
+  seccion: Fuentes de criterio y criterios de auditoría
+  contenido: Normas y criterios contra los que se comparó la materia (paso AC3).
+- clave: fundamento
+  seccion: Fundamento del concepto
+  contenido: Incumplimientos materiales o limitaciones que explican el concepto, frente a la materialidad
+    (paso AC13).
+- clave: resultados
+  seccion: Resultados de la auditoría por objetivo
+  contenido: Qué se encontró en cada objetivo específico, con cifras y fuentes.
+- clave: conclusiones
+  seccion: Conclusiones
+  contenido: Mensajes principales para la entidad y para los usuarios del informe.
+- clave: mejoramiento
+  seccion: Plan de mejoramiento y seguimiento
+  contenido: Qué acciones debe formular la entidad y cómo se hará el seguimiento.

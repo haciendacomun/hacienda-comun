@@ -1,0 +1,68 @@
+# yaml-language-server: $schema=./esquema.json
+protocolo: Hacienda Común – protocolo abierto de auditoría territorial
+version: 0.1.0
+fecha: '2026-12-03'
+estado: borrador
+licencia: CC-BY-SA-4.0
+autor:
+  nombre: Javier Enrique Polo Del Toro
+  orcid: https://orcid.org/0000-0001-8675-0002
+roles:
+- codigo: L
+  nombre: Líder de auditoría
+  nombre_corto: Líder
+- codigo: F
+  nombre: Auditor financiero
+  nombre_corto: Financiero
+- codigo: P
+  nombre: Auditor presupuestal y de resultados
+  nombre_corto: Presupuestal y resultados
+- codigo: C
+  nombre: Auditor de contratación y control fiscal interno
+  nombre_corto: Contratación y CFI
+- codigo: E
+  nombre: Todo el equipo
+  nombre_corto: Equipo
+observacion:
+  descripcion: Estructura de cada observación o hallazgo
+  atributos:
+  - clave: criterio
+    nombre: Criterio
+    descripcion: Norma, meta o estándar contra el que se compara la situación encontrada.
+  - clave: condicion
+    nombre: Condición
+    descripcion: Situación encontrada, con cifras y evidencia.
+  - clave: causa
+    nombre: Causa
+    descripcion: Razón que explica la diferencia entre la condición y el criterio.
+  - clave: efecto
+    nombre: Efecto
+    descripcion: Consecuencia real o potencial de la diferencia.
+  - clave: presunta_incidencia
+    nombre: Presunta incidencia
+    descripcion: Incidencias que la evidencia sustenta, según la lista de incidencias.
+incidencias:
+- codigo: A
+  nombre: Administrativa
+- codigo: F
+  nombre: Fiscal
+- codigo: D
+  nombre: Disciplinaria
+- codigo: P
+  nombre: Penal
+estados_solicitud:
+- clave: pendiente
+  nombre: Por solicitar
+- clave: solicitado
+  nombre: Solicitado
+- clave: recibido
+  nombre: Recibido
+- clave: incompleto
+  nombre: Incompleto
+- clave: no_aplica
+  nombre: No aplica
+marcadores:
+- marcador: '{V}'
+  significado: Vigencia auditada
+- marcador: '{V-1}'
+  significado: Vigencia anterior a la auditada

@@ -1,0 +1,320 @@
+# yaml-language-server: $schema=./esquema.json
+protocolo: Hacienda Común – protocolo abierto de auditoría territorial
+version: 0.1.0
+fecha: '2026-12-03'
+estado: borrador
+licencia: CC-BY-SA-4.0
+autor:
+  nombre: Javier Enrique Polo Del Toro
+  orcid: https://orcid.org/0000-0001-8675-0002
+fuente:
+  titulo: Guía de Auditoría Territorial en el marco de las normas internacionales ISSAI – GAT versión
+    4.0
+  autores: Contraloría General de la República, contralorías territoriales y Auditoría General de la República,
+    en el marco del SINACOF
+  fecha: '2024-03-07'
+  aprobacion: Acta 02 del Consejo Nacional del SINACOF, 7 de marzo de 2024
+  url: https://www.contraloria.gov.co/es/control-fiscal/control-fiscal-micro-proceso-auditor/sinacof/guia-de-auditoria-territorial
+  nota: El protocolo cita la GAT por numerales y resume cada paso con palabras propias; no reproduce su
+    texto.
+tipo:
+  sigla: AD
+  nombre: Auditoría de Desempeño
+  capitulo_gat: Capítulo 3 de la GAT 4.0
+  modelo_informe: Modelo 08-AD
+  materia: Tema o política pública a evaluar (por ejemplo, Programa de Alimentación Escolar)
+ejes:
+  nombre: Principio evaluado
+  valores:
+  - Economía
+  - Eficiencia
+  - Eficacia
+  - Equidad
+  - Valoración de costos ambientales
+  - Desarrollo sostenible
+etapas:
+- numero: 1
+  nombre: Planeación estratégica y estudio previo
+  nombre_corto: Tema y estudio previo
+- numero: 2
+  nombre: Diseño de la auditoría
+  nombre_corto: Diseño de la auditoría
+- numero: 3
+  nombre: Ejecución, informe y seguimiento
+  nombre_corto: Ejecución e informe
+pasos:
+- id: AD1
+  etapa: 1
+  titulo: Selección del tema o política pública
+  referencia_gat: num. 3.2.1.1.1 y 3.2.1.1.2
+  rol: L
+  registro: PT 01-AD y PT 02-AD · Hoja 1 Criterios de selección de temas
+  que_hace: 'Documenta por qué se eligió el tema: importancia, riesgo, interés ciudadano, recursos comprometidos
+    y capacidad de la auditoría para agregar valor.'
+  criterio_calidad: Los criterios de selección están calificados y justifican el tema frente a otras alternativas.
+  documentos:
+  - CI-03
+- id: AD2
+  etapa: 1
+  titulo: Asignación, independencia y comunicación
+  referencia_gat: num. 3.2.1.1.3
+  rol: L
+  registro: Memorando de asignación, Modelos 03-PF y 05-AD
+  que_hace: Recibe la asignación, firma las declaraciones de independencia y comunica a la entidad la
+    presentación de los temas que serán auditados.
+  criterio_calidad: La comunicación identifica el tema, el objetivo preliminar, el equipo y la información
+    que se solicitará.
+- id: AD3
+  etapa: 1
+  titulo: Estudio previo y conocimiento en detalle
+  referencia_gat: num. 3.2.1.2.1
+  rol: E
+  registro: Modelo 04-AD Estudio previo y conocimiento en detalle
+  que_hace: Recopila y analiza información sobre estructuras, roles, partes interesadas, recursos, objetivos
+    y resultados del programa para validar el objetivo, proponer el alcance y confirmar que la auditoría
+    agrega valor.
+  criterio_calidad: El estudio previo identifica qué no está funcionando bien y deja un objetivo preliminar
+    ajustado.
+  documentos:
+  - TE-01
+  - TE-03
+  - TE-04
+  - RE-01
+  - RE-03
+- id: AD4
+  etapa: 2
+  titulo: Evaluación de riesgos y controles
+  referencia_gat: num. 3.2.1.2.2
+  rol: C
+  registro: PT 02-AD · Hoja 2 Prueba de recorrido – Riesgos y controles
+  que_hace: Realiza la prueba de recorrido, valora el riesgo inherente, el diseño y la efectividad de
+    los controles y busca signos de irregularidades que afecten el desempeño.
+  criterio_calidad: Cada riesgo tiene su control identificado y una calificación sustentada en la prueba
+    de recorrido.
+  documentos:
+  - CI-01
+  - CI-02
+- id: AD5
+  etapa: 2
+  titulo: Riesgo de auditoría
+  referencia_gat: num. 3.2.1.2.2 y 1.3.2.5
+  rol: L
+  registro: PT 02-AD · Hoja 3 Riesgo de auditoría
+  que_hace: Califica los riesgos de selección del tema, definición de criterios, evaluación de la evidencia
+    y documentación, y define cómo mitigarlos.
+  criterio_calidad: Las mitigaciones son concretas y se reflejan en el diseño de la auditoría.
+- id: AD6
+  etapa: 2
+  titulo: Materialidad o importancia relativa
+  referencia_gat: num. 3.1.8
+  rol: F
+  registro: PT 02-AD · Hoja 4 Materialidad o importancia relativa
+  que_hace: Define la importancia relativa del tema por su valor, su naturaleza y su contexto (impacto
+    social, población afectada, interés público).
+  criterio_calidad: La materialidad combina factores cuantitativos y cualitativos y orienta qué aspectos
+    se examinan a fondo.
+  documentos:
+  - RE-02
+- id: AD7
+  etapa: 2
+  titulo: Aspectos clave, objetivos y enfoque
+  referencia_gat: num. 3.2.1.2.3
+  rol: L
+  registro: PT 02-AD · Hoja 2 Identificación de aspectos clave
+  que_hace: Define los aspectos clave del tema, la cuestión básica o problema, los objetivos de la auditoría
+    y el enfoque (orientado a resultados, a problemas o al sistema).
+  criterio_calidad: El problema está formulado con claridad y los objetivos se derivan de él.
+  documentos:
+  - TE-01
+- id: AD8
+  etapa: 2
+  titulo: Preguntas, alcance y criterios
+  referencia_gat: num. 3.2.1.2.3
+  rol: P
+  registro: Esquema de la auditoría
+  que_hace: Formula las preguntas o hipótesis de auditoría (economía, eficiencia, eficacia, controles,
+    cumplimiento), fija el alcance y los criterios con sus fuentes, y los discute con la entidad auditada.
+  criterio_calidad: Cada pregunta tiene un criterio y una fuente de evidencia; los criterios cumplen los
+    atributos de la GAT.
+  documentos:
+  - TE-02
+- id: AD9
+  etapa: 2
+  titulo: Matriz de planeación
+  referencia_gat: num. 3.2.1.2.4
+  rol: E
+  registro: PT 02-AD · Hoja 5 Matriz de planeación
+  que_hace: 'Construye y valida la matriz de planeación: preguntas, criterios, información requerida,
+    fuentes, técnicas de recolección y análisis, limitaciones y resultados esperados.'
+  criterio_calidad: La matriz está revisada por el supervisor y, si es posible, validada con expertos.
+- id: AD10
+  etapa: 2
+  titulo: Plan de trabajo y programa
+  referencia_gat: num. 3.2.1.2.5
+  rol: L
+  registro: Modelo 06-AD, Modelo 09-PF y Modelo 12-PF
+  que_hace: Elabora el plan de trabajo y el programa de auditoría con cronograma y responsables, y lo
+    aprueba en mesa de trabajo con ayuda de memoria.
+  criterio_calidad: El programa cubre todas las preguntas de la matriz y tiene fechas, responsables y
+    productos.
+- id: AD11
+  etapa: 3
+  titulo: Evidencia, recolección y análisis de datos
+  referencia_gat: num. 3.2.2.1 y 3.2.2.2
+  rol: E
+  registro: Papeles de trabajo según la Hoja 5
+  que_hace: Aplica las técnicas definidas (entrevistas, encuestas, revisión documental, análisis cuantitativo
+    y cualitativo) y documenta la evidencia suficiente, apropiada y pertinente.
+  criterio_calidad: La evidencia responde a cada pregunta y su análisis es reproducible.
+  documentos:
+  - RE-01
+  - RE-02
+  - RE-04
+  - RE-05
+  - CI-01
+- id: AD12
+  etapa: 3
+  titulo: Observaciones y hallazgos
+  referencia_gat: num. 3.2.2.3
+  rol: C
+  registro: Matriz de hallazgos
+  que_hace: Estructura las observaciones con criterio, condición, causa y efecto; identifica las de presunta
+    incidencia y las registra en la Matriz de hallazgos.
+  criterio_calidad: Cada hallazgo se explica por su causa y su efecto en el desempeño del programa.
+- id: AD13
+  etapa: 3
+  titulo: Conclusiones y recomendaciones
+  referencia_gat: num. 3.2.2.4
+  rol: L
+  registro: Conclusiones por pregunta de auditoría
+  que_hace: Responde cada pregunta de auditoría con una conclusión sustentada y formula recomendaciones
+    que atacan las causas.
+  criterio_calidad: Las conclusiones responden a los objetivos y las recomendaciones son viables y medibles.
+- id: AD14
+  etapa: 3
+  titulo: Informe final y reunión de cierre
+  referencia_gat: num. 3.2.3.1 y 3.2.3.2
+  rol: L
+  registro: Modelo 08-AD Informe auditoría de desempeño
+  que_hace: Redacta el informe con la estructura del Modelo 08-AD, lo presenta en la reunión de cierre
+    y deja constancia de los comentarios de la entidad.
+  criterio_calidad: El informe es claro, equilibrado, convincente y oportuno; distingue hallazgos, conclusiones
+    y recomendaciones.
+- id: AD15
+  etapa: 3
+  titulo: Plan de mejoramiento y seguimiento
+  referencia_gat: num. 3.2.3.3 y 3.2.4
+  rol: P
+  registro: Plan de mejoramiento y PT 06-PF
+  que_hace: 'Revisa que el plan de mejoramiento responda a las recomendaciones y programa el seguimiento:
+    cómo se realizará y cómo se informarán sus resultados.'
+  criterio_calidad: Cada acción tiene responsable, fecha e indicador, y el seguimiento está programado.
+  documentos:
+  - CI-03
+solicitud_informacion:
+- codigo: TE-01
+  grupo: Tema y política
+  documento: Documento de formulación de la política, plan, programa o proyecto, con sus objetivos
+  fuente: Entidad
+  pasos:
+  - AD3
+  - AD7
+- codigo: TE-02
+  grupo: Tema y política
+  documento: Normativa y lineamientos técnicos que rigen el programa
+  fuente: Entidad y equipo auditor
+  pasos:
+  - AD8
+- codigo: TE-03
+  grupo: Tema y política
+  documento: Estructura, roles, responsables y partes interesadas del programa
+  fuente: Entidad
+  pasos:
+  - AD3
+- codigo: TE-04
+  grupo: Tema y política
+  documento: Evaluaciones previas del programa, internas o externas
+  fuente: Entidad y DNP
+  pasos:
+  - AD3
+- codigo: RE-01
+  grupo: Recursos y resultados
+  documento: Plan de desarrollo, plan de acción e indicadores del programa con su seguimiento
+  fuente: Entidad
+  pasos:
+  - AD3
+  - AD11
+- codigo: RE-02
+  grupo: Recursos y resultados
+  documento: Presupuesto asignado y ejecutado del programa
+  fuente: Cuenta rendida y CUIPO (CHIP)
+  pasos:
+  - AD6
+  - AD11
+- codigo: RE-03
+  grupo: Recursos y resultados
+  documento: Fichas de los proyectos de inversión del programa
+  fuente: Banco de proyectos de la entidad
+  pasos:
+  - AD3
+- codigo: RE-04
+  grupo: Recursos y resultados
+  documento: Contratos y convenios del programa
+  fuente: SIA Observa y SECOP
+  pasos:
+  - AD11
+- codigo: RE-05
+  grupo: Recursos y resultados
+  documento: Bases de datos de beneficiarios, cobertura y atención
+  fuente: Entidad
+  pasos:
+  - AD11
+- codigo: CI-01
+  grupo: Control y seguimiento
+  documento: Informes de gestión, supervisión o interventoría del programa
+  fuente: Entidad
+  pasos:
+  - AD4
+  - AD11
+- codigo: CI-02
+  grupo: Control y seguimiento
+  documento: Mapa de riesgos y controles del programa
+  fuente: Entidad
+  pasos:
+  - AD4
+- codigo: CI-03
+  grupo: Control y seguimiento
+  documento: Auditorías anteriores sobre el tema y plan de mejoramiento vigente
+  fuente: Contraloría y entidad
+  pasos:
+  - AD1
+  - AD15
+informe:
+- clave: resumen
+  seccion: Resumen ejecutivo
+  contenido: Tema, principales hallazgos, conclusiones y recomendaciones en pocas líneas.
+- clave: objetivo
+  seccion: Tema, problema y objetivo de la auditoría
+  contenido: Por qué se auditó el tema, qué problema se examinó y qué objetivo se fijó (pasos AD1, AD3
+    y AD7).
+- clave: preguntas
+  seccion: Preguntas de auditoría
+  contenido: Preguntas o hipótesis de la matriz de planeación (paso AD8).
+- clave: alcance
+  seccion: Alcance
+  contenido: Periodo, componentes del programa, territorio y entidades incluidas.
+- clave: metodologia
+  seccion: Criterios y metodología
+  contenido: Criterios con su fuente y técnicas de recolección y análisis de datos (pasos AD8, AD9 y AD11).
+- clave: resultados
+  seccion: Resultados por pregunta de auditoría
+  contenido: Respuesta a cada pregunta con la evidencia que la sustenta.
+- clave: conclusiones
+  seccion: Conclusiones
+  contenido: Conclusión de cada pregunta y conclusión general sobre el desempeño del programa (paso AD13).
+- clave: recomendaciones
+  seccion: Recomendaciones
+  contenido: Recomendaciones viables y medibles que atacan las causas.
+- clave: mejoramiento
+  seccion: Plan de mejoramiento y seguimiento
+  contenido: Acciones que debe formular la entidad y cómo se hará el seguimiento (paso AD15).
