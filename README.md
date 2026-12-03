@@ -13,7 +13,7 @@ Hacienda Común es un bien común digital para que la ciudadanía, las veeduría
 1. **Protocolo abierto de auditoría.** La Guía de Auditoría Territorial (GAT 4.0), alineada con las normas ISSAI, expresada en un formato legible por máquina y con versiones: etapas, procedimientos, criterios, evidencias y papeles de trabajo.
 2. **Conectores de datos públicos.** Procesos reproducibles para leer información oficial (CHIP, CUIPO/FUT y SECOP II) y construir perfiles fiscales municipales e indicadores de alerta.
 3. **Asistente de IA soberano.** Funciona con distintos modelos, incluidos modelos abiertos que una universidad o una veeduría pueda instalar en sus propios servidores. Cita la evidencia de cada afirmación y no emite juicios de responsabilidad.
-4. **Consultorios universitarios de auditoría ciudadana.** Programas de Contaduría Pública en los que estudiantes, con supervisión docente, acompañan a la ciudadanía en el uso del protocolo.
+4. **Consultorios universitarios de auditoría ciudadana.** Programas de Contaduría Pública, Gestión del Control Fiscal, Control Fiscal y Gestión Financiera, y otros afines, en los que estudiantes, con supervisión docente, acompañan a la ciudadanía en el uso del protocolo.
 
 ## Alcance y límites
 
