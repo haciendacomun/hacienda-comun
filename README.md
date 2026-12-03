@@ -2,7 +2,7 @@
 
 **Auditoría abierta de las finanzas públicas territoriales con IA soberana.**
 
-> **Estado:** en construcción. Versión 0.1 del protocolo y de la demostración (diciembre de 2026).
+> **Estado:** en construcción. Versión 0.1 del protocolo, de la demostración y de los datos abiertos (diciembre de 2026).
 
 ## ¿Qué es?
 
@@ -27,6 +27,7 @@ Hacienda Común es un bien común digital para auditar con método las finanzas 
 | Carpeta | Contenido | Estado |
 |---|---|---|
 | [`protocolo/`](protocolo/) | Protocolo abierto de auditoría en YAML: AFGR (21 pasos), Auditoría de Cumplimiento (14) y Auditoría de Desempeño (15), con referencias a la GAT 4.0, roles, registros, solicitud de información, pronunciamientos, esquema JSON y script de validación. | Versión 0.1 |
+| [`datos/icsf/`](datos/icsf/) | Datos abiertos y código del Índice Compuesto de Sostenibilidad Financiera (ICSF e ICSF-A) de siete gobernaciones, 2000-2015, con las Operaciones Efectivas de Caja del DNP, reproducibles con un script en Python. | Versión 0.1 |
 | [`demo/`](demo/) | Demostración autónoma, construida desde el protocolo, con tres auditorías completas de un municipio ficticio y una vista para cada tipo de usuario. Se abre en cualquier navegador, sin conexión. | Versión 0.1 |
 | [`docs/`](docs/) | Fuentes de datos públicos y declaración del uso de IA. | — |
 
@@ -57,8 +58,8 @@ Javier Polo Del Toro, contador público e investigador en control fiscal y finan
 3. a sovereign, model-agnostic AI assistant that can run on open models hosted by a university or a civic group, and that cites the evidence behind every statement;
 4. university audit clinics and citizen training: supervised students from accounting, fiscal control, public financial management and related programs train and support citizens, with open courses, guides and solved cases on an open Moodle learning platform at haciendacomun.org.
 
-**In this repository:** version 0.1 of the machine-readable audit protocol (`protocolo/`: 21, 14 and 15 steps for the three audit types, with a JSON schema and a validator), an offline demo built from the protocol, with complete audits of a fictional municipality and a view for each type of user (`demo/`) and notes on data sources and AI use (`docs/`).
+**In this repository:** version 0.1 of the machine-readable audit protocol (`protocolo/`: 21, 14 and 15 steps for the three audit types, with a JSON schema and a validator), open data and code for a departmental financial sustainability index built from official cash-operations data (`datos/icsf/`), an offline demo built from the protocol, with complete audits of a fictional municipality and a view for each type of user (`demo/`) and notes on data sources and AI use (`docs/`).
 
-It produces evidence-based observations, not official audit rulings, and it is politically neutral: equal access for everyone, no rankings of politicians and no electoral use. The pilot will cover the municipalities of Magdalena, Colombia. Status: under construction; version 0.1 of the protocol and the demo (December 2026).
+It produces evidence-based observations, not official audit rulings, and it is politically neutral: equal access for everyone, no rankings of politicians and no electoral use. The pilot will cover the municipalities of Magdalena, Colombia. Status: under construction; version 0.1 of the protocol, the demo and the open data (December 2026).
 
 Code: AGPL-3.0. Methodology, documents and training materials: CC BY-SA 4.0.

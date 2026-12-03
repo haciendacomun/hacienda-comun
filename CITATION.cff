@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "Si usa este material, cítelo así. / If you use this material, please cite it as below."
 title: "Hacienda Común: auditoría abierta de las finanzas públicas territoriales"
-abstract: "Protocolo abierto y legible por máquina de auditoría territorial basado en la GAT 4.0 (Auditoría Financiera de Gestión y Resultados, Auditoría de Cumplimiento y Auditoría de Desempeño) y demostración con un caso de estudio ficticio."
+abstract: "Protocolo abierto y legible por máquina de auditoría territorial basado en la GAT 4.0 (Auditoría Financiera de Gestión y Resultados, Auditoría de Cumplimiento y Auditoría de Desempeño), una demostración con un caso de estudio ficticio y los datos abiertos y el código del Índice Compuesto de Sostenibilidad Financiera de las gobernaciones (ICSF e ICSF-A)."
 type: software
 authors:
   - family-names: "Polo Del Toro"
