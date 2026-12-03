@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Si usa este material, cítelo así. / If you use this material, please cite it as below."
+title: "Hacienda Común: auditoría abierta de las finanzas públicas territoriales"
+abstract: "Protocolo abierto y legible por máquina de auditoría territorial basado en la GAT 4.0 (Auditoría Financiera de Gestión y Resultados, Auditoría de Cumplimiento y Auditoría de Desempeño) y demostración con un caso de estudio ficticio."
+type: software
+authors:
+  - family-names: "Polo Del Toro"
+    given-names: "Javier Enrique"
+    orcid: "https://orcid.org/0000-0001-8675-0002"
+version: "0.1.0"
+date-released: "2026-12-03"
+license: AGPL-3.0
+repository-code: "https://github.com/haciendacomun/hacienda-comun"
+keywords:
+  - auditoría territorial
+  - control fiscal
+  - control social
+  - finanzas públicas
+  - GAT 4.0
+  - ISSAI
+  - datos abiertos
+  - Colombia

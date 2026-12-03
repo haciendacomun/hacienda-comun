@@ -2,7 +2,7 @@
 
 **Auditoría abierta de las finanzas públicas territoriales con IA soberana.**
 
-> **Estado:** en construcción (diciembre de 2026).
+> **Estado:** en construcción. Versión 0.1 del protocolo y de la demostración (diciembre de 2026).
 
 ## ¿Qué es?
 
@@ -21,6 +21,14 @@ Hacienda Común es un bien común digital para auditar con método las finanzas 
 2. **Conectores de datos públicos.** Procesos reproducibles para leer información oficial (CHIP, CUIPO/FUT y SECOP II) y construir perfiles fiscales municipales e indicadores de alerta.
 3. **Asistente de IA soberano.** Funciona con distintos modelos, incluidos modelos abiertos que una universidad o una veeduría pueda instalar en sus propios servidores. Cita la evidencia de cada afirmación y no emite juicios de responsabilidad.
 4. **Consultorios universitarios y formación ciudadana.** Programas de Contaduría Pública, Gestión del Control Fiscal, Control Fiscal y Gestión Financiera, y otros afines, en los que estudiantes, con supervisión docente, forman y acompañan a la ciudadanía en el uso del protocolo. La formación se ofrecerá en un aula virtual abierta (Moodle) alojada en haciendacomun.org, con cursos, guías y casos resueltos con datos públicos.
+
+## Contenido del repositorio
+
+| Carpeta | Contenido | Estado |
+|---|---|---|
+| [`protocolo/`](protocolo/) | Protocolo abierto de auditoría en YAML: AFGR (21 pasos), Auditoría de Cumplimiento (14) y Auditoría de Desempeño (15), con referencias a la GAT 4.0, roles, registros, solicitud de información, pronunciamientos, esquema JSON y script de validación. | Versión 0.1 |
+| [`demo/`](demo/) | Demostración autónoma, construida desde el protocolo, con tres auditorías completas de un municipio ficticio y una vista para cada tipo de usuario. Se abre en cualquier navegador, sin conexión. | Versión 0.1 |
+| [`docs/`](docs/) | Fuentes de datos públicos y declaración del uso de IA. | — |
 
 ## Alcance y límites
 
@@ -49,6 +57,8 @@ Javier Polo Del Toro, contador público e investigador en control fiscal y finan
 3. a sovereign, model-agnostic AI assistant that can run on open models hosted by a university or a civic group, and that cites the evidence behind every statement;
 4. university audit clinics and citizen training: supervised students from accounting, fiscal control, public financial management and related programs train and support citizens, with open courses, guides and solved cases on an open Moodle learning platform at haciendacomun.org.
 
-It produces evidence-based observations, not official audit rulings, and it is politically neutral: equal access for everyone, no rankings of politicians and no electoral use. The pilot will cover the municipalities of Magdalena, Colombia. Status: under construction (December 2026).
+**In this repository:** version 0.1 of the machine-readable audit protocol (`protocolo/`: 21, 14 and 15 steps for the three audit types, with a JSON schema and a validator), an offline demo built from the protocol, with complete audits of a fictional municipality and a view for each type of user (`demo/`) and notes on data sources and AI use (`docs/`).
+
+It produces evidence-based observations, not official audit rulings, and it is politically neutral: equal access for everyone, no rankings of politicians and no electoral use. The pilot will cover the municipalities of Magdalena, Colombia. Status: under construction; version 0.1 of the protocol and the demo (December 2026).
 
 Code: AGPL-3.0. Methodology, documents and training materials: CC BY-SA 4.0.
