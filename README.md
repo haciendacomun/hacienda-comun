@@ -39,7 +39,7 @@ Javier Polo Del Toro, contador público e investigador en control fiscal y finan
 1. an open, machine-readable audit protocol based on Colombia's Territorial Audit Guide (GAT 4.0), aligned with ISSAI standards;
 2. reproducible connectors to official public data (CHIP, CUIPO/FUT, SECOP II);
 3. a sovereign, model-agnostic AI assistant that can run on open models hosted by a university or a civic group, and that cites the evidence behind every statement;
-4. university audit clinics (*consultorios*) where supervised accounting students support citizen oversight.
+4. university audit clinics (*consultorios*) where supervised students from accounting, fiscal control, public financial management and related programs support citizen oversight.
 
 It produces evidence-based observations, not official audit rulings. The pilot will cover the municipalities of Magdalena, Colombia. Status: under construction (December 2026).
 
